@@ -14,7 +14,7 @@ way.
 
 | | What it is | Where |
 |---|---|---|
-| **This repo** | Fork of WSJT-Z (WSJT-X 3.0.0 base + mod 2.0.18) | `uaro-radio/wsjt-z` |
+| **This repo** | Fork of WSJT-Z (WSJT-X 3.0.0 base + mod 2.0.21) | `uaro-radio/wsjt-z` |
 | **WSJT-X fork** | The same features on upstream WSJT-X 3.0.2 | `uaro-radio/wsjtx` |
 | **The platform** | The award site the two talk to | `PetroOstapuk/UaHamAward` |
 
@@ -155,6 +155,53 @@ file, or the next release repeats the omission.
 
 ---
 
+## Merging a new WSJT-Z release
+
+There is no `upstream` remote, on purpose (see Boundaries). Fetch by URL into
+a namespace of its own, tags included, so nothing lands in `refs/tags`:
+
+```sh
+git fetch --no-tags https://github.com/sq9fve/wsjt-z.git \
+  '+refs/heads/master:refs/remotes/sq9fve/master' \
+  '+refs/tags/*:refs/remotes/sq9fve/tags/*'
+```
+
+**This tree's copy of upstream history is a rewrite**: the same files under
+other commit ids. The newest ancestor git finds in common with `sq9fve/master`
+is from April 2026, so a plain merge takes that base, and GitHub's "N commits
+behind sq9fve/wsjt-z:master" is the same miscount. The fork's real base is the
+newest upstream commit whose *tree* is in `master` — since 2.0.21, upstream
+`decedf3`, which is `45b8355` here.
+
+Replay upstream's commits onto our copy of that base, prove the replay by its
+tree, and merge the result, so the merge sees only the fork's changes against
+upstream's:
+
+```sh
+git switch -c sync/upstream 45b8355
+git cherry-pick -x $(git rev-list --reverse --topo-order --no-merges decedf3..sq9fve/master)
+test "$(git rev-parse HEAD^{tree})" = "$(git rev-parse sq9fve/master^{tree})"
+git switch master
+git merge --no-ff --no-commit -X ignore-cr-at-eol sync/upstream
+sed -i 's/\r$//' Configuration.cpp Configuration.hpp   # LF here, CRLF upstream
+```
+
+- Merge commits are not replayed, and a pull request that merged its own
+  branches may not apply in a line — #129 did not (changelog, 2.0.21). The
+  tree test is what proves the replay.
+- Without `ignore-cr-at-eol` every line of `Configuration.cpp`/`.hpp`
+  conflicts: they are CRLF upstream and LF here.
+- Drop assistant co-author lines from the replayed messages (Commits, below);
+  keep the human ones.
+- Read each new place upstream shows a station, or answers one, against "How
+  the filter integrates here".
+
+Then bump `WSJT_FORK_TAG`, run `lupdate` (Translating), and rewrite
+`.uaham/release-notes.md` — the merge changes `VERSION_Z`, so the push is a
+release.
+
+---
+
 ## Gotchas that cost real time
 
 **Windows: `.tls_common` from the Fortran OpenMP build.** `decoder.f90` and
@@ -238,10 +285,14 @@ settings store the primary prefix (`UR`, `JA`, `K`), never the id.
 
 ## Translating
 
-`translations/wsjtx_uk.ts`, about 1160 of 1550 strings. Most came from the
+`translations/wsjtx_uk.ts`, about 1180 of 1570 strings. Most came from the
 WSJT-X fork by merge; the rest are WSJT-Z's own settings and windows.
 
 ```sh
+docker run --rm -v "$PWD:/src" -u "$(id -u):$(id -g)" -e HOME=/tmp -w /src \
+  uaham/wsjtx-build lupdate -silent -recursive -I . \
+  Configuration.cpp Configuration.ui main.cpp widgets logbook Network UaHam \
+  models item_delegates validators -ts translations/wsjtx_uk.ts
 .uaham/tools/uk_merge.py  ../wsjtx/translations/wsjtx_uk.ts translations/wsjtx_uk.ts
 .uaham/tools/uk_merge2.py ../wsjtx/translations/wsjtx_uk.ts translations/wsjtx_uk.ts
 .uaham/tools/uk_list.py   translations/wsjtx_uk.ts MainWindow 1 40

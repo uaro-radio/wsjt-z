@@ -9,6 +9,45 @@ than the obvious alternative.
 
 ---
 
+## 3.0.0-2.0.21-uaham4 — 2026-12-05
+
+### Upstream WSJT-Z 2.0.19, 2.0.20 and 2.0.21
+
+Everything SQ9FVE released after the fork was cut: the DX Station Map, AutoRx,
+log rotation, the PSK Reporter query migration (the old endpoint stopped
+answering in late October, so uaham3's PSK Reporter window has been empty
+since), the TCI out-of-band fix, the startup freeze fix, and fresh `cty.dat`,
+`ALLCALL7.TXT` and `USState.db`. Nothing upstream touched `UaHam/`. The fork's
+own changes came through unaltered, file for file.
+
+Three things about how it came over, because the next merge will meet them:
+
+- **The base had to be named.** This tree's copy of upstream history is a
+  rewrite, so git's merge base with `sq9fve/master` is an April commit. The
+  fork was really cut from `695bd51` (`c86ce54` here: same files, other id).
+  Upstream's commits since were replayed onto `c86ce54` with `cherry-pick -x`,
+  the replayed tree checked byte-identical to upstream's `decedf3`, and that
+  branch merged — so the merge saw only the fork's changes against upstream's.
+- **One pull request did not linearise.** Inside #129 upstream applied
+  `patch-map`, reverted it, built `patch3`/`patch3a` on the reverted state and
+  merged that with a second `patch-map`. Replayed in a line, the pair that
+  cancels out was skipped and `patch3 + patch3a` went in as one commit, since
+  `patch3` alone does not apply on the surviving `patch-map`.
+- **Line endings.** `Configuration.cpp`/`.hpp` are CRLF upstream and LF here
+  since `e37c2e9`, so every line conflicted. Merged with
+  `-X ignore-cr-at-eol`, then normalised back to LF.
+
+AI co-author trailers in upstream's messages were dropped on replay, per the
+commit rules; the one human co-author was kept.
+
+The map plots stations calling you from three places. Two are behind the
+country filter already: the Rx Frequency branch tests `!uahamHidden`, and
+`processMessage` runs only for a station that got through. The third is the
+MSK144 fast path in `fastSink`, which no filter in this fork has ever gated —
+the WSJT-X fork gates it (`45f3d0d51` there), this one does not yet.
+
+---
+
 ## 3.0.0-2.0.18-uaham3 — 2026-08-20
 
 ### Auto-sequencing answered a filtered station it had just worked

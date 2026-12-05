@@ -4,13 +4,28 @@
 
 Це **не офіційний реліз WSJT-Z**. Про проблеми саме з тим, що описано нижче, пишіть сюди, а не авторам WSJT-Z чи WSJT-X.
 
-## Що змінилось від `uaham2`
+## Що змінилось від `uaham3`
 
-Одне виправлення, і його чути в ефірі. Якщо ви даєте CQ з увімкненою галочкою **«Apply filtering to stations calling us»**, станція, з якою ви щойно провели зв'язок, могла обійти ваші фільтри й затягнути вас у друге автоматичне QSO. Досить було, щоб вона відповіла самим лише рапортом — `-10`, `R-10`, `RR73` чи `73`. У такому пакеті немає локатора, тому жодна з наступних перевірок за нього не бралася, і автопослідовність відповідала так, ніби фільтрів не існує.
+**WSJT-Z оновлено з 2.0.18 до 2.0.21** — це все, що SQ9FVE випустив відтоді (2.0.19, 2.0.20 і 2.0.21). Фільтр країн, з'єднання з сайтом і український інтерфейс працюють так само, як раніше.
 
-Тепер, поки ви кличете CQ, така станція проходить ті самі фільтри, що й будь-яка інша. На зв'язок, який уже почався, це не впливає: доки QSO триває, ваш кореспондент лишається поза фільтрами — інакше ви б втратили другу половину власного зв'язку. Якщо галочку вимкнено, не змінюється нічого: вона й далі означає рівно те, що написано в її підказці.
+**Нове:**
 
-Знайшов і виправив Дмитро Данилченко ([@ddanilchenko](https://github.com/ddanilchenko)) — [PR #1](https://github.com/uaro-radio/wsjt-z/pull/1). Дякуємо.
+- **Карта DX-станцій** (Вигляд → Карта DX-станцій) — окреме вікно з мапою світу: на ній видно станції, що кличуть вас, і ваші записані зв'язки.
+- **Автоприйом (AutoRx)** — у цикл Auto CQ / Auto Call можна вставити кілька періодів лише прийому. Поки вони тривають, ціль DX очищено, а передавач вимкнено.
+- **Архівування журналу** (Файл → Архівувати wsjtx_log.adi) — поточний ADIF-журнал зберігається окремим файлом із датою й часом у назві, а записи далі йдуть у новий.
+
+**Виправлено:**
+
+- **PSK Reporter знову працює.** Сервіс, до якого звертався WSJT-Z, з кінця жовтня не відповідає, тож у `uaham3` вікно PSK Reporter лишалося порожнім. Тепер WSJT-Z користується чинним API pskreporter.info. Вікно оновлюється раз на 5 хвилин і не опитує сервер, коли закрите.
+- **TCI** — зникла хибна помилка «frequency is OOB» одразу після підключення трансивера.
+- **Запуск** — інтерфейс більше не зависає на 16–20 секунд.
+- **Кнопка «Очистити»** — правий клік і потрійний клік тепер роблять одне й те саме. У режимі FT8 Hound після очищення вибирається Tx1, а не Tx6.
+- **«Полювання» (Pounce)** вимикається саме, коли ви вмикаєте Auto Call чи Auto CQ.
+- **MSK144** — період T/R запам'ятовується окремо для КХ, 6/4 м і 2 м; Ftol за замовчуванням — 100 Гц.
+
+Оновлено бази: `cty.dat`, `ALLCALL7.TXT`, `USState.db`.
+
+Подробиці — у [журналі змін WSJT-Z](https://github.com/sq9fve/wsjt-z/blob/master/changelog.txt).
 
 ## Що додано
 
@@ -42,13 +57,28 @@ A build of **WSJT-Z** with [uahamaward.com](https://uahamaward.com) integration.
 
 This is **not an official WSJT-Z release**. Report problems with what is described below here, not to the WSJT-Z or WSJT-X authors.
 
-## Changed since `uaham2`
+## Changed since `uaham3`
 
-One fix, and it is audible on the air. When you call CQ with **"Apply filtering to stations calling us"** switched on, a station you had just worked could slip past your filters and pull you into a second automatic QSO. All it took was an answer carrying nothing but a report — `-10`, `R-10`, `RR73` or `73`. Such a message has no grid square, so none of the later checks would look at it, and auto-sequencing replied as though the filters were not there.
+**WSJT-Z updated from 2.0.18 to 2.0.21** — everything SQ9FVE has released since (2.0.19, 2.0.20 and 2.0.21). The country filter, the site connection and the Ukrainian interface work exactly as before.
 
-While you are calling CQ that station now goes through the same filters as anyone else. A QSO already under way is untouched: for as long as it runs your correspondent stays exempt from filtering, or you would lose the second half of your own contact. With the setting off nothing changes at all — it still means exactly what its tooltip says.
+**New:**
 
-Found and fixed by Dmitry Danilchenko ([@ddanilchenko](https://github.com/ddanilchenko)) in [PR #1](https://github.com/uaro-radio/wsjt-z/pull/1). Thank you.
+- **DX Station Map** (View → DX Station Map) — a separate window with a world map showing the stations calling you and the contacts you have logged.
+- **AutoRx** — a few receive-only periods can be inserted into the Auto CQ / Auto Call cycle. While they run, the DX target is cleared and the transmitter is disabled.
+- **Log rotation** (File → Rotate wsjtx_log.adi) — the current ADIF log is set aside as a file whose name carries the date and time, and logging continues in a fresh one.
+
+**Fixed:**
+
+- **PSK Reporter works again.** The service WSJT-Z queried has not answered since late October, so in `uaham3` the PSK Reporter window stayed empty. WSJT-Z now uses pskreporter.info's current API. The window refreshes every 5 minutes and does not poll the server while it is closed.
+- **TCI** — no more spurious "frequency is OOB" error right after the rig is opened.
+- **Startup** — the interface no longer freezes for 16–20 seconds.
+- **Erase button** — right-click and triple-click now do the same thing. In FT8 Hound mode erasing selects Tx1 instead of Tx6.
+- **Pounce** switches itself off when you enable Auto Call or Auto CQ.
+- **MSK144** — the T/R period is remembered separately for HF, 6/4 m and 2 m; Ftol defaults to 100 Hz.
+
+Updated data: `cty.dat`, `ALLCALL7.TXT`, `USState.db`.
+
+Details in the [WSJT-Z changelog](https://github.com/sq9fve/wsjt-z/blob/master/changelog.txt).
 
 ## What was added
 
