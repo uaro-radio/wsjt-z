@@ -875,6 +875,15 @@ Configuration::Configuration (QNetworkAccessManager * network_manager, QDir cons
 {
 }
 
+void Configuration::rescan_logbook ()
+{
+  auto * impl_ptr = m_.operator-> ();
+  if (impl_ptr && impl_ptr->logbook_)
+    {
+      impl_ptr->logbook_->rescan ();
+    }
+}
+
 Configuration::~Configuration ()
 {
 }
@@ -1642,8 +1651,7 @@ Configuration::impl::impl (Configuration * self, QNetworkAccessManager * network
 
   ui_->frequencies_table_view->horizontalHeader ()->setResizeContentsPrecision (0);
   ui_->frequencies_table_view->horizontalHeader ()->moveSection(8, 3); // swap preferred to be in front of description
-  ui_->frequencies_table_view->verticalHeader ()->setSectionResizeMode (QHeaderView::ResizeToContents);
-  ui_->frequencies_table_view->verticalHeader ()->setResizeContentsPrecision (0);
+  ui_->frequencies_table_view->verticalHeader ()->setSectionResizeMode (QHeaderView::Fixed);
   ui_->frequencies_table_view->sortByColumn (FrequencyList_v2_101::frequency_column, Qt::AscendingOrder);
   ui_->frequencies_table_view->setColumnHidden (FrequencyList_v2_101::frequency_mhz_column, true);
   ui_->frequencies_table_view->setColumnHidden (FrequencyList_v2_101::source_column, true);
@@ -3092,9 +3100,7 @@ void Configuration::impl::on_reset_highlighting_to_defaults_push_button_clicked 
 
 void Configuration::impl::on_rescan_log_push_button_clicked (bool /*clicked*/)
 {
-  if (logbook_) {
-    logbook_->rescan ();
-  }
+  self_->rescan_logbook ();
 }
 
 void Configuration::impl::on_CTY_download_button_clicked (bool /*clicked*/)
@@ -3127,7 +3133,7 @@ void Configuration::impl::after_CTY_downloaded ()
 {
   ui_->CTY_download_button->setEnabled (true);
   if (logbook_) {
-    logbook_->rescan ();
+    self_->rescan_logbook ();
     ui_->CTY_file_label->setText(QString{"CTY File Version: %1"}.arg(logbook_->cty_version()));
   }
 }
