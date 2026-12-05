@@ -46,6 +46,33 @@ country filter already: the Rx Frequency branch tests `!uahamHidden`, and
 MSK144 fast path in `fastSink`, which no filter in this fork has ever gated —
 the WSJT-X fork gates it (`45f3d0d51` there), this one does not yet.
 
+### Windows build moved to UCRT64
+
+On 2026-12-05 the Windows job stopped at its first step: MSYS2 has dropped
+the Qt5 modules and libusb from its MINGW64 repository ("target not found").
+It builds in UCRT64 now, where all of them are still published and where
+upstream WSJT-X builds 3.3; the WSJT-X fork moved at the same time. The next
+stop was Hamlib: current winpthreads no longer defines `_POSIX_TIMERS`, so
+Hamlib 4.7.0's `lib/precise_time.c` skips its `clock_gettime` timer for a
+Windows fallback that calls `assert()` without `<assert.h>` and does not
+compile. Upstream WSJT-X's one-line patch, which tests `CLOCK_MONOTONIC`
+instead, is copied verbatim to the same path
+(`.github/patches/hamlib-windows-precise-time.patch`) and applied before
+Hamlib is configured.
+
+So uaham4 is the first Windows build of this fork on the Universal C Runtime
+rather than `msvcrt.dll`, and it was checked for the two ways that can go
+wrong. Mixed runtimes: all 78 executables and DLLs in the installer import
+the UCRT, none imports `msvcrt.dll`, and everything else they import is
+either shipped or part of Windows. Upgrades: the installer does not remove
+the previous version first (`CPACK_NSIS_ENABLE_UNINSTALL_BEFORE_INSTALL` is
+not set), but it ships every file uaham3 did, plus `libz-1.dll`, so
+installing over uaham3 overwrites every old-runtime file. Unpacked on
+Windows 10 22H2 without installing, the branch build started cleanly:
+Hamlib, `jt9` and the Ukrainian interface loaded, the title read
+`v3.0.0-uaham4`, and with the site connection switched on it answered
+`hello` on loopback.
+
 ---
 
 ## 3.0.0-2.0.18-uaham3 — 2026-08-20
