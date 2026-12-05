@@ -9,6 +9,37 @@ than the obvious alternative.
 
 ---
 
+## 3.0.0-2.0.21-uaham5 — 2026-12-05
+
+### Windows: ship the OpenSSL that Qt actually loads
+
+uaham4's PSK Reporter window, the headline fix of WSJT-Z 2.0.21, could not
+work on Windows: the query goes to `https://retrieve.pskreporter.info`, and
+the installer carried no OpenSSL its Qt would load. Qt 5 on Windows has no
+TLS of its own; `QSslSocket` loads OpenSSL by file name at run time, and the
+name follows the OpenSSL Qt was built against. This tree installed
+`contrib/tls/libssl-1_1*.dll`, copied from WSJT-X when Qt there still wanted
+1.1. MSYS2's MINGW64 Qt, which built uaham1–3, asks for `libssl-3-x64.dll`;
+its UCRT64 Qt asks for `libssl-4-x64.dll`. So every Windows build of this
+fork has shipped an OpenSSL nothing loads, and QRZ lookups
+(`https://xmldata.qrz.com`) failed the same way.
+
+It went unnoticed because the test machine has WSJT-X installed: its `bin`
+is on `PATH` and carries `libssl-3-x64.dll`, which uaham1–3 found there.
+uaham4 wants version 4, which nothing on that machine has, and that gave it
+away — reading which names `Qt5Network.dll` asks for and comparing them with
+the files in `bin/` (the commands are in AGENTS.md, under the gotchas).
+
+The fix is upstream WSJT-X's own from May 2026 ("Bundle OpenSSL runtime DLLs
+from build environment, not static repo copy"), made after the same failure
+on a clean Windows 11: install whatever `libssl-*`/`libcrypto-*` DLLs the
+build environment's `$MSYSTEM_PREFIX/bin` holds, and warn at configure time
+when there are none. Upstream deleted `contrib/tls`; here the files stay,
+because upstream WSJT-Z still carries them and deleting them would turn its
+next change there into a conflict. Nothing installs them any more.
+
+---
+
 ## 3.0.0-2.0.21-uaham4 — 2026-12-05
 
 ### Upstream WSJT-Z 2.0.19, 2.0.20 and 2.0.21

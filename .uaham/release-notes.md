@@ -4,6 +4,12 @@
 
 Це **не офіційний реліз WSJT-Z**. Про проблеми саме з тим, що описано нижче, пишіть сюди, а не авторам WSJT-Z чи WSJT-X.
 
+## Що змінилось від `uaham4`
+
+**Windows: знову працює HTTPS** — вікно PSK Reporter і пошук у QRZ. Інсталятор `uaham4` віз бібліотеки OpenSSL не тієї версії, яку шукає його Qt, тож кожен запит через HTTPS закінчувався помилкою «TLS initialization failed», і вікно PSK Reporter лишалося порожнім. Тепер інсталятор кладе той OpenSSL, з яким зібрано Qt. Якщо у вас `uaham4` під Windows — оновіться. Збірок для Linux це не стосується.
+
+Вада давніша за `uaham4`: і в `uaham1`–`uaham3` HTTPS працював лише там, де OpenSSL 3 випадково знаходився в `PATH`, наприклад поряд зі встановленим WSJT-X.
+
 ## Що змінилось від `uaham3`
 
 **WSJT-Z оновлено з 2.0.18 до 2.0.21** — це все, що SQ9FVE випустив відтоді (2.0.19, 2.0.20 і 2.0.21). Фільтр країн, з'єднання з сайтом і український інтерфейс працюють так само, як раніше.
@@ -56,6 +62,12 @@ Windows — `.exe`. Linux — `.deb` або `.rpm` під вашу архіте�
 A build of **WSJT-Z** with [uahamaward.com](https://uahamaward.com) integration. Everything else is SQ9FVE's WSJT-Z, unchanged.
 
 This is **not an official WSJT-Z release**. Report problems with what is described below here, not to the WSJT-Z or WSJT-X authors.
+
+## Changed since `uaham4`
+
+**Windows: HTTPS works again** — the PSK Reporter window and QRZ lookups. The `uaham4` installer shipped OpenSSL libraries of a different version than the one its Qt looks for, so every HTTPS request ended in "TLS initialization failed" and the PSK Reporter window stayed empty. The installer now ships the OpenSSL Qt was built with. If you are on `uaham4` under Windows, update. The Linux builds are not affected.
+
+The flaw is older than `uaham4`: in `uaham1`–`uaham3` HTTPS only worked where OpenSSL 3 happened to be on `PATH`, for instance next to an installed WSJT-X.
 
 ## Changed since `uaham3`
 

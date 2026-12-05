@@ -71,7 +71,7 @@ set_build_type (GA)
 # Appended to whatever the release channel produced, so this tree's GA build
 # reads 3.0.0-uaham1. Setting it empty produces an unmarked build, which is
 # only ever right when the changes here have gone upstream.
-set (WSJT_FORK_TAG "uaham4" CACHE STRING "Fork marker appended to the version string; empty for none.")
+set (WSJT_FORK_TAG "uaham5" CACHE STRING "Fork marker appended to the version string; empty for none.")
 if (WSJT_FORK_TAG)
   set (BUILD_TYPE_REVISION "${BUILD_TYPE_REVISION}-${WSJT_FORK_TAG}")
 endif ()
@@ -1846,18 +1846,36 @@ install (DIRECTORY
   #COMPONENT runtime
   )
 
-# OpenSSL runtime DLLs for PSKReporter / hamlib network TLS on Windows.
-# Without these Qt's QSslSocket reports "TLS initialization failed" and
-# PSKReporter spotting fails. Mirrors wsjtx-orig.
+# OpenSSL runtime DLLs for the PSK Reporter window and QRZ lookups on
+# Windows. Qt's QSslSocket loads OpenSSL by file name at run time, and the
+# name follows the OpenSSL Qt was built against: libssl-1_1*.dll for the Qt
+# this block was first written for, libssl-3-x64.dll for MSYS2's MINGW64 Qt,
+# libssl-4-x64.dll for its UCRT64 Qt today. Without a match Qt reports "TLS
+# initialization failed" and every HTTPS request fails. So the DLLs come from
+# the build environment, as upstream WSJT-X has done since May 2026 ("Bundle
+# OpenSSL runtime DLLs from build environment, not static repo copy"), and
+# not from contrib/tls, whose OpenSSL 1.1 copies no current Qt loads.
 if (WIN32)
-  install (FILES
-    contrib/tls/libssl-1_1.dll
-    contrib/tls/libcrypto-1_1.dll
-    contrib/tls/libssl-1_1-x64.dll
-    contrib/tls/libcrypto-1_1-x64.dll
-    DESTINATION ${CMAKE_INSTALL_BINDIR}
-    #COMPONENT runtime
+  set (_openssl_msys_prefix "$ENV{MSYSTEM_PREFIX}")
+  if (NOT _openssl_msys_prefix)
+    set (_openssl_msys_prefix "/mingw64")
+  endif ()
+  file (GLOB _openssl_runtime_dlls
+    "${_openssl_msys_prefix}/bin/libssl-*.dll"
+    "${_openssl_msys_prefix}/bin/libcrypto-*.dll"
   )
+  if (_openssl_runtime_dlls)
+    install (FILES ${_openssl_runtime_dlls}
+      DESTINATION ${CMAKE_INSTALL_BINDIR}
+      #COMPONENT runtime
+    )
+  else ()
+    message (WARNING
+      "OpenSSL runtime DLLs not found at ${_openssl_msys_prefix}/bin - "
+      "the PSK Reporter window and QRZ lookups will fail on installs "
+      "without OpenSSL in PATH."
+    )
+  endif ()
 endif (WIN32)
 
 #

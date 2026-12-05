@@ -221,6 +221,18 @@ from MinGW gcc 16 on a placement-new'd flexible-array struct. Demoted to a
 warning for Windows + gcc 16 or newer only, exactly as upstream WSJT-X scopes
 it; every other platform keeps `-Werror`.
 
+**Windows: Qt loads OpenSSL by file name, and the test machine hides a
+missing one.** Qt 5 has no TLS of its own on Windows: `QSslSocket` looks for
+`libssl-<N>-x64.dll` with whatever N Qt was built against — 3 in MINGW64,
+4 in UCRT64 at the end of 2026. The package has to carry exactly that, which
+`CMakeLists.txt` now takes from `$MSYSTEM_PREFIX/bin`. uaham1–4 shipped the
+OpenSSL 1.1 from `contrib/tls` that nothing loads, and three releases went by
+unnoticed because the lab PC has WSJT-X's `bin` on `PATH`, with OpenSSL 3
+beside it. Check the package, not a machine:
+
+    strings -e l bin/Qt5Network.dll | grep '^lib\(ssl\|crypto\)'
+    ls bin | grep -i -E 'ssl|crypto'
+
 **Linux: no AppImage.** `linuxdeploy` rejects this tree's AppDir with
 "Could not find suitable icon for Icon entry: wsjtx_icon" while accepting one
 built the same way from WSJT-X — same linuxdeploy build, byte-identical
