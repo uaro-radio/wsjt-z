@@ -19,7 +19,11 @@
     <message numerus="yes">
         <location filename="../widgets/AbstractLogWindow.cpp" line="66"/>
         <source>Are you sure you want to delete the %n selected QSO(s) from the log?</source>
-        <translation><numerusform>Ви впевнені, що хочете видалити %n позначених QSO з журналу?</numerusform><numerusform>Ви впевнені, що хочете видалити %n позначених QSO з журналу?</numerusform><numerusform>Ви впевнені, що хочете видалити %n позначених QSO з журналу?</numerusform></translation>
+        <translation>
+            <numerusform>Ви впевнені, що хочете видалити %n позначених QSO з журналу?</numerusform>
+            <numerusform>Ви впевнені, що хочете видалити %n позначених QSO з журналу?</numerusform>
+            <numerusform>Ви впевнені, що хочете видалити %n позначених QSO з журналу?</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -139,7 +143,7 @@
     <message>
         <location filename="../widgets/astro.ui" line="40"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;One station does all Doppler shift correction, their QSO partner receives and transmits on the sked frequency.&lt;/p&gt;&lt;p&gt;If the rig does not accept CAT QSY commands while transmitting a single correction is applied for the whole transmit period.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Одна станція виконує всю поправку на доплерівський зсув, і її сигнал чути на власній частоті зв'язку.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Одна станція виконує всю поправку на доплерівський зсув, і її сигнал чути на власній частоті зв&apos;язку.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../widgets/astro.ui" line="43"/>
@@ -474,207 +478,207 @@
 <context>
     <name>Configuration::impl</name>
     <message>
-        <location filename="../Configuration.cpp" line="1435"/>
-        <location filename="../Configuration.cpp" line="1628"/>
-        <location filename="../Configuration.cpp" line="1657"/>
+        <location filename="../Configuration.cpp" line="1444"/>
+        <location filename="../Configuration.cpp" line="1637"/>
+        <location filename="../Configuration.cpp" line="1665"/>
         <source>&amp;Delete</source>
         <translation>&amp;Видалити</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="1436"/>
-        <location filename="../Configuration.cpp" line="1661"/>
+        <location filename="../Configuration.cpp" line="1445"/>
+        <location filename="../Configuration.cpp" line="1669"/>
         <source>&amp;Insert ...</source>
         <translation>&amp;Вставити ...</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="1463"/>
+        <location filename="../Configuration.cpp" line="1472"/>
         <source>UaHam F&amp;ilter</source>
         <translation>Фільтр &amp;країн</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="1464"/>
+        <location filename="../Configuration.cpp" line="1473"/>
         <source>UaHam &amp;Site</source>
         <translation>&amp;Сайт UaHam</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="1466"/>
+        <location filename="../Configuration.cpp" line="1475"/>
         <source>&amp;Language</source>
         <translation>&amp;Мова</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="1475"/>
+        <location filename="../Configuration.cpp" line="1484"/>
         <source>Failed to create save directory</source>
         <translation>Не вдалося створити каталог збереження</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="1476"/>
+        <location filename="../Configuration.cpp" line="1485"/>
         <source>path: &quot;%1%</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="1487"/>
+        <location filename="../Configuration.cpp" line="1496"/>
         <source>Failed to create samples directory</source>
         <translation>Не вдалося створити каталог зразків</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="1488"/>
+        <location filename="../Configuration.cpp" line="1497"/>
         <source>path: &quot;%1&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="1665"/>
+        <location filename="../Configuration.cpp" line="1673"/>
         <source>&amp;Load ...</source>
         <translation>&amp;Завантажити ...</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="1669"/>
+        <location filename="../Configuration.cpp" line="1677"/>
         <source>&amp;Save as ...</source>
         <translation>&amp;Зберегти як ...</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="1673"/>
+        <location filename="../Configuration.cpp" line="1681"/>
         <source>&amp;Merge ...</source>
-        <translation>&amp;Об'єднати ...</translation>
+        <translation>&amp;Об&apos;єднати ...</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="1677"/>
+        <location filename="../Configuration.cpp" line="1685"/>
         <source>&amp;Reset</source>
         <translation>Скинути</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2539"/>
+        <location filename="../Configuration.cpp" line="2547"/>
         <source>Serial Port:</source>
         <translation>Послідовний порт:</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2540"/>
+        <location filename="../Configuration.cpp" line="2548"/>
         <source>Serial port used for CAT control</source>
         <translation>Послідовний порт для керування CAT</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2547"/>
+        <location filename="../Configuration.cpp" line="2555"/>
         <source>TCI Server:</source>
         <translation>Сервер TCI:</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2548"/>
+        <location filename="../Configuration.cpp" line="2556"/>
         <source>Optional hostname and port of TCI service.
 Leave blank for a sensible default on this machine.
 Formats:
 	hostname:port
 	IPv4-address:port
 	[IPv6-address]:port</source>
-        <translation>Необов'язкові ім'я вузла й порт служби TCI.
+        <translation>Необов&apos;язкові ім&apos;я вузла й порт служби TCI.
 Лишіть порожнім, щоб узяти розумне значення для цієї машини.
 Формати:</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2560"/>
+        <location filename="../Configuration.cpp" line="2568"/>
         <source>Network Server:</source>
         <translation>Мережевий сервер:</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2561"/>
+        <location filename="../Configuration.cpp" line="2569"/>
         <source>Optional hostname and port of network service.
 Leave blank for a sensible default on this machine.
 Formats:
 	hostname:port
 	IPv4-address:port
 	[IPv6-address]:port</source>
-        <translation>Необов'язкові ім'я вузла й порт мережевої служби.
+        <translation>Необов&apos;язкові ім&apos;я вузла й порт мережевої служби.
 Лишіть порожнім, щоб узяти розумне значення для цієї машини.
 Формати:</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2573"/>
+        <location filename="../Configuration.cpp" line="2581"/>
         <source>USB Device:</source>
         <translation>Пристрій USB:</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2574"/>
+        <location filename="../Configuration.cpp" line="2582"/>
         <source>Optional device identification.
 Leave blank for a sensible default for the rig.
 Format:
 	[VID[:PID[:VENDOR[:PRODUCT]]]]</source>
-        <translation>Необов'язкове визначення пристрою.
+        <translation>Необов&apos;язкове визначення пристрою.
 Лишіть порожнім, щоб узяти розумне значення для трансивера.
 Формат:</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2610"/>
         <location filename="../Configuration.cpp" line="2618"/>
+        <location filename="../Configuration.cpp" line="2626"/>
         <source>Invalid audio input device</source>
         <translation>Хибний звуковий пристрій входу</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2626"/>
+        <location filename="../Configuration.cpp" line="2634"/>
         <source>Invalid audio output device</source>
         <translation>Хибний звуковий пристрій виходу</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2632"/>
+        <location filename="../Configuration.cpp" line="2640"/>
         <source>Invalid PTT method</source>
         <translation>Хибний спосіб керування передачею</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2642"/>
+        <location filename="../Configuration.cpp" line="2650"/>
         <source>Invalid PTT port</source>
         <translation>Хибний порт керування передачею</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2650"/>
-        <location filename="../Configuration.cpp" line="2659"/>
+        <location filename="../Configuration.cpp" line="2658"/>
+        <location filename="../Configuration.cpp" line="2667"/>
         <source>Invalid Contest Exchange</source>
         <translation>Хибний обмін для змагань</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2651"/>
+        <location filename="../Configuration.cpp" line="2659"/>
         <source>You must input a valid ARRL Field Day exchange</source>
         <translation>Потрібно ввести дійсний обмін ARRL Field Day</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2660"/>
+        <location filename="../Configuration.cpp" line="2668"/>
         <source>You must input a valid ARRL RTTY Roundup exchange</source>
         <translation>Потрібно ввести дійсний обмін ARRL RTTY Roundup</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="2666"/>
+        <location filename="../Configuration.cpp" line="2674"/>
         <source>Pending DNS lookup, please try again later</source>
         <translation>Триває запит до DNS, спробуйте пізніше</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3086"/>
+        <location filename="../Configuration.cpp" line="3094"/>
         <source>Reset Decode Highlighting</source>
         <translation>Скинути виділення декодів</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3087"/>
+        <location filename="../Configuration.cpp" line="3095"/>
         <source>Reset all decode highlighting and priorities to default values</source>
         <translation>Повернути всім виділенням і пріоритетам типові значення</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3122"/>
+        <location filename="../Configuration.cpp" line="3128"/>
         <source>Error Loading CTY.DAT</source>
         <translation>Помилка завантаження CTY.DAT</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3143"/>
+        <location filename="../Configuration.cpp" line="3149"/>
         <source>WSJT-X Decoded Text Font Chooser</source>
         <translation>Вибір шрифту декодованого тексту WSJT-X</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3178"/>
-        <location filename="../Configuration.cpp" line="3225"/>
+        <location filename="../Configuration.cpp" line="3184"/>
+        <location filename="../Configuration.cpp" line="3231"/>
         <source>Hamlib update only available on Windows.</source>
         <translation>Оновлення Hamlib доступне лише у Windows.</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3185"/>
+        <location filename="../Configuration.cpp" line="3191"/>
         <source>Error Loading libhamlib-4.dll</source>
         <translation>Помилка завантаження libhamlib-4.dll</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3198"/>
+        <location filename="../Configuration.cpp" line="3204"/>
         <source>Hamlib Update successful 
 
 New Hamlib will be used after restart</source>
@@ -683,7 +687,7 @@ New Hamlib will be used after restart</source>
 Новий Hamlib буде задіяно після перезапуску</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3217"/>
+        <location filename="../Configuration.cpp" line="3223"/>
         <source>Hamlib successfully reverted 
 
 Reverted Hamlib will be used after restart</source>
@@ -692,131 +696,131 @@ Reverted Hamlib will be used after restart</source>
 Попередній Hamlib буде задіяно після перезапуску</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3222"/>
+        <location filename="../Configuration.cpp" line="3228"/>
         <source>No Hamlib update found that could be reverted</source>
         <translation>Не знайдено оновлення Hamlib, яке можна було б скасувати</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3432"/>
+        <location filename="../Configuration.cpp" line="3438"/>
         <source>Error in network address</source>
         <translation>Помилка в мережевій адресі</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3464"/>
+        <location filename="../Configuration.cpp" line="3470"/>
         <source>UDP server DNS lookup failed</source>
         <translation>Не вдалося визначити адресу сервера UDP через DNS</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3488"/>
+        <location filename="../Configuration.cpp" line="3494"/>
         <source>MAC-ambiguous multicast groups addresses not supported</source>
         <translation>Групові адреси з неоднозначним MAC не підтримуються</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3514"/>
+        <location filename="../Configuration.cpp" line="3520"/>
         <source>Load Working Frequencies</source>
         <translation>Завантажити робочі частоти</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3514"/>
-        <location filename="../Configuration.cpp" line="3534"/>
-        <location filename="../Configuration.cpp" line="3608"/>
+        <location filename="../Configuration.cpp" line="3520"/>
+        <location filename="../Configuration.cpp" line="3540"/>
+        <location filename="../Configuration.cpp" line="3614"/>
         <source>Frequency files (*.qrg *.qrg.json);;All files (*.*)</source>
         <translation>Файли частот (*.qrg *.qrg.json);;Усі файли (*.*)</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3521"/>
+        <location filename="../Configuration.cpp" line="3527"/>
         <source>Replace Working Frequencies</source>
         <translation>Замінити робочі частоти</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3522"/>
+        <location filename="../Configuration.cpp" line="3528"/>
         <source>Are you sure you want to discard your current working frequencies and replace them with the loaded ones?</source>
         <translation>Ви впевнені, що хочете відкинути поточні робочі частоти й замінити їх завантаженими?</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3534"/>
+        <location filename="../Configuration.cpp" line="3540"/>
         <source>Merge Working Frequencies</source>
-        <translation>Об'єднати робочі частоти</translation>
+        <translation>Об&apos;єднати робочі частоти</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3559"/>
+        <location filename="../Configuration.cpp" line="3565"/>
         <source>Error reading frequency file</source>
         <translation>Помилка читання файлу частот</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3568"/>
-        <location filename="../Configuration.cpp" line="3577"/>
-        <location filename="../Configuration.cpp" line="3599"/>
+        <location filename="../Configuration.cpp" line="3574"/>
+        <location filename="../Configuration.cpp" line="3583"/>
+        <location filename="../Configuration.cpp" line="3605"/>
         <source>Not a valid frequencies file</source>
         <translation>Це не файл частот</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3568"/>
+        <location filename="../Configuration.cpp" line="3574"/>
         <source>Incorrect file magic</source>
         <translation>Хибна сигнатура файлу</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3577"/>
+        <location filename="../Configuration.cpp" line="3583"/>
         <source>Version is too new</source>
         <translation>Версія занадто нова</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3599"/>
+        <location filename="../Configuration.cpp" line="3605"/>
         <source>Contents corrupt</source>
         <translation>Вміст пошкоджено</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3608"/>
+        <location filename="../Configuration.cpp" line="3614"/>
         <source>Save Working Frequencies</source>
         <translation>Зберегти робочі частоти</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3621"/>
+        <location filename="../Configuration.cpp" line="3627"/>
         <source>Only Save Selected  Working Frequencies</source>
         <translation>Зберегти лише позначені робочі частоти</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3622"/>
+        <location filename="../Configuration.cpp" line="3628"/>
         <source>Are you sure you want to save only the working frequencies that are currently selected? Click No to save all.</source>
         <translation>Ви впевнені, що хочете зберегти лише позначені робочі частоти? Натисніть «Ні», щоб зберегти всі.</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3655"/>
+        <location filename="../Configuration.cpp" line="3661"/>
         <source>Reset Working Frequencies</source>
         <translation>Скинути робочі частоти</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3656"/>
+        <location filename="../Configuration.cpp" line="3662"/>
         <source>Are you sure you want to discard your current working frequencies and replace them with default ones?</source>
         <translation>Ви впевнені, що хочете відкинути поточні робочі частоти й замінити їх типовими?</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3696"/>
+        <location filename="../Configuration.cpp" line="3702"/>
         <source>Save Directory</source>
         <translation>Каталог збереження</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3710"/>
+        <location filename="../Configuration.cpp" line="3716"/>
         <source>AzEl Directory</source>
         <translation>Каталог AzEl</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3975"/>
+        <location filename="../Configuration.cpp" line="3981"/>
         <source>Rig control error</source>
         <translation>Помилка керування трансивером</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="3976"/>
+        <location filename="../Configuration.cpp" line="3982"/>
         <source>Failed to open connection to rig</source>
-        <translation>Не вдалося встановити з'єднання з трансивером</translation>
+        <translation>Не вдалося встановити з&apos;єднання з трансивером</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="4329"/>
+        <location filename="../Configuration.cpp" line="4335"/>
         <source>Rig failure</source>
         <translation>Збій трансивера</translation>
     </message>
     <message>
-        <location filename="../Configuration.cpp" line="4386"/>
+        <location filename="../Configuration.cpp" line="4392"/>
         <source>Not found</source>
         <comment>audio device missing</comment>
         <translation>Не знайдено</translation>
@@ -1140,7 +1144,7 @@ Reverted Hamlib will be used after restart</source>
     <message>
         <location filename="../widgets/ExportCabrillo.ui" line="231"/>
         <source>Name:</source>
-        <translation>Ім'я:</translation>
+        <translation>Ім&apos;я:</translation>
     </message>
     <message>
         <location filename="../widgets/ExportCabrillo.ui" line="251"/>
@@ -1297,7 +1301,7 @@ Reverted Hamlib will be used after restart</source>
     <message>
         <location filename="../widgets/FoxLogWindow.ui" line="99"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Last 10: Average rate (QSOs/hour) for the last 10 QSOs.&lt;br/&gt;Last 100:  Average rate (QSOs/hour) for the last 100 QSOs. &lt;br/&gt;Last 60m: Average rate (QSOs/hour) for the last 60 minutes.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Останні 10: середній темп (QSO за годину) за останніми 10 зв'язками.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Останні 10: середній темп (QSO за годину) за останніми 10 зв&apos;язками.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../widgets/FoxLogWindow.cpp" line="55"/>
@@ -1421,7 +1425,7 @@ Reverted Hamlib will be used after restart</source>
         <location filename="../models/FrequencyList.cpp" line="813"/>
         <location filename="../models/FrequencyList.cpp" line="1185"/>
         <source>Frequency</source>
-        <translation type="unfinished"></translation>
+        <translation>Частота</translation>
     </message>
     <message>
         <location filename="../models/FrequencyList.cpp" line="846"/>
@@ -1527,7 +1531,7 @@ Reverted Hamlib will be used after restart</source>
     <message>
         <location filename="../widgets/logqso.ui" line="28"/>
         <source>Click OK to confirm the following QSO:</source>
-        <translation>Натисніть «Гаразд», щоб підтвердити зв'язок:</translation>
+        <translation>Натисніть «Гаразд», щоб підтвердити зв&apos;язок:</translation>
     </message>
     <message>
         <location filename="../widgets/logqso.ui" line="44"/>
@@ -1578,7 +1582,7 @@ Reverted Hamlib will be used after restart</source>
     <message>
         <location filename="../widgets/logqso.ui" line="312"/>
         <source>Name</source>
-        <translation>Ім'я</translation>
+        <translation>Ім&apos;я</translation>
     </message>
     <message>
         <location filename="../widgets/logqso.ui" line="338"/>
@@ -1711,7 +1715,7 @@ Reverted Hamlib will be used after restart</source>
         <location filename="../widgets/logqso.cpp" line="239"/>
         <location filename="../widgets/logqso.cpp" line="260"/>
         <source>Invalid QSO Data</source>
-        <translation>Хибні дані зв'язку</translation>
+        <translation>Хибні дані зв&apos;язку</translation>
     </message>
     <message>
         <location filename="../widgets/logqso.cpp" line="240"/>
@@ -1726,7 +1730,7 @@ Reverted Hamlib will be used after restart</source>
     <message>
         <location filename="../widgets/logqso.cpp" line="254"/>
         <source>Failed to record QSO: %1</source>
-        <translation>Не вдалося записати зв'язок: %1</translation>
+        <translation>Не вдалося записати зв&apos;язок: %1</translation>
     </message>
     <message>
         <location filename="../widgets/logqso.cpp" line="261"/>
@@ -1760,7 +1764,7 @@ Reverted Hamlib will be used after restart</source>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="50"/>
         <location filename="../widgets/mainwindow.ui" line="317"/>
-        <location filename="../widgets/mainwindow.cpp" line="15876"/>
+        <location filename="../widgets/mainwindow.cpp" line="16239"/>
         <source>Band Activity</source>
         <translation>Активність на діапазоні</translation>
     </message>
@@ -1775,13 +1779,13 @@ Reverted Hamlib will be used after restart</source>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="194"/>
         <location filename="../widgets/mainwindow.ui" line="1069"/>
-        <location filename="../widgets/mainwindow.cpp" line="3409"/>
-        <location filename="../widgets/mainwindow.cpp" line="9447"/>
-        <location filename="../widgets/mainwindow.cpp" line="9561"/>
-        <location filename="../widgets/mainwindow.cpp" line="9618"/>
-        <location filename="../widgets/mainwindow.cpp" line="9671"/>
-        <location filename="../widgets/mainwindow.cpp" line="9921"/>
-        <location filename="../widgets/mainwindow.cpp" line="9984"/>
+        <location filename="../widgets/mainwindow.cpp" line="3460"/>
+        <location filename="../widgets/mainwindow.cpp" line="9578"/>
+        <location filename="../widgets/mainwindow.cpp" line="9692"/>
+        <location filename="../widgets/mainwindow.cpp" line="9749"/>
+        <location filename="../widgets/mainwindow.cpp" line="9802"/>
+        <location filename="../widgets/mainwindow.cpp" line="10052"/>
+        <location filename="../widgets/mainwindow.cpp" line="10115"/>
         <source>Rx Frequency</source>
         <translation>Частота прийому</translation>
     </message>
@@ -1868,12 +1872,12 @@ Reverted Hamlib will be used after restart</source>
         <location filename="../widgets/mainwindow-orig.ui" line="469"/>
         <location filename="../widgets/mainwindow.ui" line="160"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Decode most recent Rx period at QSO Frequency&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Декодувати останній період прийому на частоті зв'язку&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Декодувати останній період прийому на частоті зв&apos;язку&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="472"/>
         <source>Decode most recent Rx period at QSO Frequency</source>
-        <translation>Декодувати останній період прийому на частоті зв'язку</translation>
+        <translation>Декодувати останній період прийому на частоті зв&apos;язку</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="487"/>
@@ -1946,15 +1950,15 @@ Reverted Hamlib will be used after restart</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="788"/>
-        <location filename="../widgets/mainwindow.ui" line="4572"/>
+        <location filename="../widgets/mainwindow.ui" line="4611"/>
         <source>Callsign of station to be worked</source>
-        <translation>Позивний станції, з якою проводиться зв'язок</translation>
+        <translation>Позивний станції, з якою проводиться зв&apos;язок</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="807"/>
-        <location filename="../widgets/mainwindow.ui" line="4628"/>
+        <location filename="../widgets/mainwindow.ui" line="4667"/>
         <source>Locator of station to be worked</source>
-        <translation>Локатор станції, з якою проводиться зв'язок</translation>
+        <translation>Локатор станції, з якою проводиться зв&apos;язок</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="810"/>
@@ -1992,13 +1996,13 @@ Reverted Hamlib will be used after restart</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="866"/>
-        <location filename="../widgets/mainwindow.ui" line="4703"/>
+        <location filename="../widgets/mainwindow.ui" line="4742"/>
         <source>Adjust Tx audio level</source>
         <translation>Рівень звуку на передачу</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="894"/>
-        <location filename="../widgets/mainwindow.ui" line="4681"/>
+        <location filename="../widgets/mainwindow.ui" line="4720"/>
         <source> Pwr</source>
         <translation>Пот.</translation>
     </message>
@@ -2006,7 +2010,7 @@ Reverted Hamlib will be used after restart</source>
         <location filename="../widgets/mainwindow-orig.ui" line="921"/>
         <location filename="../widgets/mainwindow-orig.ui" line="2697"/>
         <location filename="../widgets/mainwindow.ui" line="2304"/>
-        <location filename="../widgets/mainwindow.ui" line="4136"/>
+        <location filename="../widgets/mainwindow.ui" line="4175"/>
         <source>  %</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2018,7 +2022,7 @@ Reverted Hamlib will be used after restart</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="960"/>
-        <location filename="../widgets/mainwindow.ui" line="4749"/>
+        <location filename="../widgets/mainwindow.ui" line="4788"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;30dB recommended when only noise present&lt;br/&gt;Green when good&lt;br/&gt;Red when clipping may occur&lt;br/&gt;Yellow when too low&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Рекомендовано 30 дБ, коли є лише шум&lt;br/&gt;Зелений — добре&lt;br/&gt;Червоний — можливе обмеження&lt;br/&gt;Жовтий — замало&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -2081,7 +2085,7 @@ Not available to nonstandard callsign holders.</source>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="1117"/>
         <location filename="../widgets/mainwindow.ui" line="2457"/>
-        <location filename="../widgets/mainwindow.cpp" line="9710"/>
+        <location filename="../widgets/mainwindow.cpp" line="9841"/>
         <source>Fox</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2166,7 +2170,7 @@ When not checked you can view the calibration results.</source>
         <location filename="../widgets/mainwindow-orig.ui" line="1203"/>
         <location filename="../widgets/mainwindow-orig.ui" line="3414"/>
         <location filename="../widgets/mainwindow.ui" line="2323"/>
-        <location filename="../widgets/mainwindow.ui" line="5086"/>
+        <location filename="../widgets/mainwindow.ui" line="5127"/>
         <source>Fast</source>
         <translation>Швидкий</translation>
     </message>
@@ -2224,7 +2228,7 @@ When not checked you can view the calibration results.</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="1269"/>
-        <location filename="../widgets/mainwindow.ui" line="4446"/>
+        <location filename="../widgets/mainwindow.ui" line="4485"/>
         <source>Audio Tx frequency</source>
         <translation>Звукова частота передачі</translation>
     </message>
@@ -2234,23 +2238,23 @@ When not checked you can view the calibration results.</source>
         <location filename="../widgets/mainwindow-orig.ui" line="2504"/>
         <location filename="../widgets/mainwindow-orig.ui" line="2526"/>
         <location filename="../widgets/mainwindow-orig.ui" line="2551"/>
-        <location filename="../widgets/mainwindow.ui" line="3943"/>
-        <location filename="../widgets/mainwindow.ui" line="3965"/>
-        <location filename="../widgets/mainwindow.ui" line="3990"/>
+        <location filename="../widgets/mainwindow.ui" line="3982"/>
+        <location filename="../widgets/mainwindow.ui" line="4004"/>
+        <location filename="../widgets/mainwindow.ui" line="4029"/>
         <source>  Hz</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="1278"/>
         <location filename="../widgets/mainwindow-orig.ui" line="2507"/>
-        <location filename="../widgets/mainwindow.ui" line="3946"/>
+        <location filename="../widgets/mainwindow.ui" line="3985"/>
         <source>Tx  </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="1314"/>
         <location filename="../widgets/mainwindow-orig.ui" line="1317"/>
-        <location filename="../widgets/mainwindow.ui" line="4436"/>
+        <location filename="../widgets/mainwindow.ui" line="4475"/>
         <source>Set Tx frequency to Rx Frequency</source>
         <translation>Встановити частоту передачі рівною частоті прийому</translation>
     </message>
@@ -2269,14 +2273,14 @@ When not checked you can view the calibration results.</source>
         <location filename="../widgets/mainwindow-orig.ui" line="1345"/>
         <location filename="../widgets/mainwindow-orig.ui" line="2554"/>
         <location filename="../widgets/mainwindow.ui" line="2285"/>
-        <location filename="../widgets/mainwindow.ui" line="3993"/>
+        <location filename="../widgets/mainwindow.ui" line="4032"/>
         <source>F Tol  </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="1379"/>
         <location filename="../widgets/mainwindow-orig.ui" line="1382"/>
-        <location filename="../widgets/mainwindow.ui" line="4402"/>
+        <location filename="../widgets/mainwindow.ui" line="4441"/>
         <source>Set Rx frequency to Tx Frequency</source>
         <translation>Встановити частоту прийому рівною частоті передачі</translation>
     </message>
@@ -2287,14 +2291,14 @@ When not checked you can view the calibration results.</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="1394"/>
-        <location filename="../widgets/mainwindow.ui" line="4353"/>
+        <location filename="../widgets/mainwindow.ui" line="4392"/>
         <source>Audio Rx frequency</source>
         <translation>Звукова частота прийому</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="1403"/>
         <location filename="../widgets/mainwindow-orig.ui" line="2529"/>
-        <location filename="../widgets/mainwindow.ui" line="3968"/>
+        <location filename="../widgets/mainwindow.ui" line="4007"/>
         <source>Rx  </source>
         <translation type="unfinished"></translation>
     </message>
@@ -2329,7 +2333,7 @@ When not checked you can view the calibration results.</source>
         <location filename="../widgets/mainwindow-orig.ui" line="1453"/>
         <location filename="../widgets/mainwindow-orig.ui" line="2713"/>
         <location filename="../widgets/mainwindow.ui" line="2181"/>
-        <location filename="../widgets/mainwindow.ui" line="4152"/>
+        <location filename="../widgets/mainwindow.ui" line="4191"/>
         <source>  s</source>
         <translation>  с</translation>
     </message>
@@ -2337,7 +2341,7 @@ When not checked you can view the calibration results.</source>
         <location filename="../widgets/mainwindow-orig.ui" line="1456"/>
         <location filename="../widgets/mainwindow-orig.ui" line="2716"/>
         <location filename="../widgets/mainwindow.ui" line="2184"/>
-        <location filename="../widgets/mainwindow.ui" line="4155"/>
+        <location filename="../widgets/mainwindow.ui" line="4194"/>
         <source>T/R  </source>
         <translation type="unfinished"></translation>
     </message>
@@ -2422,8 +2426,8 @@ When not checked you can view the calibration results.</source>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="1703"/>
         <location filename="../widgets/mainwindow.ui" line="1298"/>
-        <location filename="../widgets/mainwindow.ui" line="5014"/>
-        <location filename="../widgets/mainwindow.ui" line="5037"/>
+        <location filename="../widgets/mainwindow.ui" line="5055"/>
+        <location filename="../widgets/mainwindow.ui" line="5078"/>
         <source>1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2674,8 +2678,8 @@ Double-click to reset to the standard 73 message</source>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2040"/>
         <location filename="../widgets/mainwindow.ui" line="1735"/>
-        <location filename="../widgets/mainwindow.ui" line="5015"/>
-        <location filename="../widgets/mainwindow.ui" line="5038"/>
+        <location filename="../widgets/mainwindow.ui" line="5056"/>
+        <location filename="../widgets/mainwindow.ui" line="5079"/>
         <source>2</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2867,11 +2871,11 @@ Double-click to reset to the standard 73 message</source>
         <location filename="../widgets/mainwindow-orig.ui" line="2577"/>
         <location filename="../widgets/mainwindow.ui" line="1962"/>
         <location filename="../widgets/mainwindow.ui" line="1969"/>
-        <location filename="../widgets/mainwindow.ui" line="4016"/>
-        <location filename="../widgets/mainwindow.cpp" line="2053"/>
-        <location filename="../widgets/mainwindow.cpp" line="8995"/>
-        <location filename="../widgets/mainwindow.cpp" line="10338"/>
-        <location filename="../widgets/mainwindow.cpp" line="12166"/>
+        <location filename="../widgets/mainwindow.ui" line="4055"/>
+        <location filename="../widgets/mainwindow.cpp" line="2081"/>
+        <location filename="../widgets/mainwindow.cpp" line="9109"/>
+        <location filename="../widgets/mainwindow.cpp" line="10477"/>
+        <location filename="../widgets/mainwindow.cpp" line="12419"/>
         <source>Random</source>
         <translation>Випадково</translation>
     </message>
@@ -2906,7 +2910,7 @@ Double-click to reset to the standard 73 message</source>
         <location filename="../widgets/mainwindow-orig.ui" line="2311"/>
         <location filename="../widgets/mainwindow.ui" line="690"/>
         <location filename="../widgets/mainwindow.ui" line="1989"/>
-        <location filename="../widgets/mainwindow.ui" line="3806"/>
+        <location filename="../widgets/mainwindow.ui" line="3845"/>
         <source>Distance</source>
         <translation>Відстань</translation>
     </message>
@@ -2964,205 +2968,205 @@ Double-click to reset to the standard 73 message</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2582"/>
-        <location filename="../widgets/mainwindow.ui" line="4021"/>
+        <location filename="../widgets/mainwindow.ui" line="4060"/>
         <source>1/2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2587"/>
-        <location filename="../widgets/mainwindow.ui" line="4026"/>
+        <location filename="../widgets/mainwindow.ui" line="4065"/>
         <source>2/2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2592"/>
-        <location filename="../widgets/mainwindow.ui" line="4031"/>
+        <location filename="../widgets/mainwindow.ui" line="4070"/>
         <source>1/3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2597"/>
-        <location filename="../widgets/mainwindow.ui" line="4036"/>
+        <location filename="../widgets/mainwindow.ui" line="4075"/>
         <source>2/3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2602"/>
-        <location filename="../widgets/mainwindow.ui" line="4041"/>
+        <location filename="../widgets/mainwindow.ui" line="4080"/>
         <source>3/3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2607"/>
-        <location filename="../widgets/mainwindow.ui" line="4046"/>
+        <location filename="../widgets/mainwindow.ui" line="4085"/>
         <source>1/4</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2612"/>
-        <location filename="../widgets/mainwindow.ui" line="4051"/>
+        <location filename="../widgets/mainwindow.ui" line="4090"/>
         <source>2/4</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2617"/>
-        <location filename="../widgets/mainwindow.ui" line="4056"/>
+        <location filename="../widgets/mainwindow.ui" line="4095"/>
         <source>3/4</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2622"/>
-        <location filename="../widgets/mainwindow.ui" line="4061"/>
+        <location filename="../widgets/mainwindow.ui" line="4100"/>
         <source>4/4</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2627"/>
-        <location filename="../widgets/mainwindow.ui" line="4066"/>
+        <location filename="../widgets/mainwindow.ui" line="4105"/>
         <source>1/5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2632"/>
-        <location filename="../widgets/mainwindow.ui" line="4071"/>
+        <location filename="../widgets/mainwindow.ui" line="4110"/>
         <source>2/5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2637"/>
-        <location filename="../widgets/mainwindow.ui" line="4076"/>
+        <location filename="../widgets/mainwindow.ui" line="4115"/>
         <source>3/5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2642"/>
-        <location filename="../widgets/mainwindow.ui" line="4081"/>
+        <location filename="../widgets/mainwindow.ui" line="4120"/>
         <source>4/5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2647"/>
-        <location filename="../widgets/mainwindow.ui" line="4086"/>
+        <location filename="../widgets/mainwindow.ui" line="4125"/>
         <source>5/5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2652"/>
-        <location filename="../widgets/mainwindow.ui" line="4091"/>
+        <location filename="../widgets/mainwindow.ui" line="4130"/>
         <source>1/6</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2657"/>
-        <location filename="../widgets/mainwindow.ui" line="4096"/>
+        <location filename="../widgets/mainwindow.ui" line="4135"/>
         <source>2/6</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2662"/>
-        <location filename="../widgets/mainwindow.ui" line="4101"/>
+        <location filename="../widgets/mainwindow.ui" line="4140"/>
         <source>3/6</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2667"/>
-        <location filename="../widgets/mainwindow.ui" line="4106"/>
+        <location filename="../widgets/mainwindow.ui" line="4145"/>
         <source>4/6</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2672"/>
-        <location filename="../widgets/mainwindow.ui" line="4111"/>
+        <location filename="../widgets/mainwindow.ui" line="4150"/>
         <source>5/6</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2677"/>
-        <location filename="../widgets/mainwindow.ui" line="4116"/>
+        <location filename="../widgets/mainwindow.ui" line="4155"/>
         <source>6/6</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2685"/>
-        <location filename="../widgets/mainwindow.ui" line="4124"/>
+        <location filename="../widgets/mainwindow.ui" line="4163"/>
         <source>Percentage of minute sequences devoted to transmitting.</source>
         <translation>Відсоток хвилинних періодів, відведених на передачу.</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2700"/>
-        <location filename="../widgets/mainwindow.ui" line="4139"/>
+        <location filename="../widgets/mainwindow.ui" line="4178"/>
         <source>Tx Pct </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2729"/>
-        <location filename="../widgets/mainwindow.ui" line="4168"/>
+        <location filename="../widgets/mainwindow.ui" line="4207"/>
         <source>Band Hopping</source>
         <translation>Перехід діапазонами</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2738"/>
-        <location filename="../widgets/mainwindow.ui" line="4177"/>
+        <location filename="../widgets/mainwindow.ui" line="4216"/>
         <source>Choose bands and times of day for band-hopping.</source>
         <translation>Оберіть діапазони й час доби для переходу між діапазонами.</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2741"/>
-        <location filename="../widgets/mainwindow.ui" line="4180"/>
+        <location filename="../widgets/mainwindow.ui" line="4219"/>
         <source>Schedule ...</source>
         <translation>Розклад ...</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2759"/>
-        <location filename="../widgets/mainwindow.ui" line="4198"/>
+        <location filename="../widgets/mainwindow.ui" line="4237"/>
         <source>Upload decoded messages to WSPRnet.org.</source>
         <translation>Вивантажувати декодовані повідомлення на WSPRnet.org.</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2768"/>
-        <location filename="../widgets/mainwindow.ui" line="4207"/>
+        <location filename="../widgets/mainwindow.ui" line="4246"/>
         <source>Upload spots</source>
         <translation>Вивантажувати споти</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2777"/>
-        <location filename="../widgets/mainwindow.ui" line="4216"/>
+        <location filename="../widgets/mainwindow.ui" line="4255"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;6 digit locators cause 2 different messages to be sent, the second contains the full locator but only a hashed callsign, other stations must have decoded the first once before they can decode your call in the second. Check this option to only send 4 digit locators if it will avoid the two message protocol.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Шестизначні локатори призводять до надсилання двох різних повідомлень: друге містить повний локатор, але лише хешований позивний. Позначте, якщо надаєте перевагу повідомленням 1-го типу з чотиризначним локатором.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2780"/>
-        <location filename="../widgets/mainwindow.ui" line="4219"/>
+        <location filename="../widgets/mainwindow.ui" line="4258"/>
         <source>6 digit locators cause 2 different messages to be sent, the second contains the full locator but only a hashed callsign, other stations must have decoded the first once before they can decode your call in the second. Check this option to only send 4 digit locators if it will avoid the two message protocol.</source>
         <translation>Шестизначні локатори призводять до надсилання двох різних повідомлень: друге містить повний локатор, але лише хешований позивний. Позначте, якщо надаєте перевагу повідомленням 1-го типу з чотиризначним локатором.</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2783"/>
-        <location filename="../widgets/mainwindow.ui" line="4222"/>
+        <location filename="../widgets/mainwindow.ui" line="4261"/>
         <source>Prefer Type 1 messages</source>
         <translation>Надавати перевагу повідомленням 1-го типу</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2793"/>
-        <location filename="../widgets/mainwindow.ui" line="4232"/>
+        <location filename="../widgets/mainwindow.ui" line="4271"/>
         <source>No own call decodes</source>
         <translation>Без декодів власного позивного</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2802"/>
-        <location filename="../widgets/mainwindow.ui" line="4241"/>
+        <location filename="../widgets/mainwindow.ui" line="4280"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Transmit during the next sequence.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Передавати в наступному періоді.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2817"/>
-        <location filename="../widgets/mainwindow.ui" line="4256"/>
+        <location filename="../widgets/mainwindow.ui" line="4295"/>
         <source>Tx Next</source>
         <translation>Наступна передача</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="2844"/>
-        <location filename="../widgets/mainwindow.ui" line="4283"/>
+        <location filename="../widgets/mainwindow.ui" line="4322"/>
         <source>Set Tx power in dBm (dB above 1 mW) as part of your WSPR message.</source>
         <translation>Задайте потужність передачі в дБм (дБ понад 1 мВт) як частину повідомлення WSPR.</translation>
     </message>
@@ -3199,7 +3203,7 @@ Double-click to reset to the standard 73 message</source>
         <location filename="../widgets/mainwindow-orig.ui" line="2981"/>
         <location filename="../widgets/mainwindow-orig.ui" line="3700"/>
         <location filename="../widgets/mainwindow.ui" line="2613"/>
-        <location filename="../widgets/mainwindow.ui" line="5388"/>
+        <location filename="../widgets/mainwindow.ui" line="5434"/>
         <source>FT8</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3213,7 +3217,7 @@ Double-click to reset to the standard 73 message</source>
         <location filename="../widgets/mainwindow-orig.ui" line="3003"/>
         <location filename="../widgets/mainwindow-orig.ui" line="3780"/>
         <location filename="../widgets/mainwindow.ui" line="2635"/>
-        <location filename="../widgets/mainwindow.ui" line="5489"/>
+        <location filename="../widgets/mainwindow.ui" line="5535"/>
         <source>FT4</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3239,7 +3243,7 @@ Double-click to reset to the standard 73 message</source>
         <location filename="../widgets/mainwindow-orig.ui" line="3050"/>
         <location filename="../widgets/mainwindow-orig.ui" line="3804"/>
         <location filename="../widgets/mainwindow.ui" line="2682"/>
-        <location filename="../widgets/mainwindow.ui" line="5617"/>
+        <location filename="../widgets/mainwindow.ui" line="5663"/>
         <source>Q65</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3253,7 +3257,7 @@ Double-click to reset to the standard 73 message</source>
         <location filename="../widgets/mainwindow-orig.ui" line="3075"/>
         <location filename="../widgets/mainwindow-orig.ui" line="3510"/>
         <location filename="../widgets/mainwindow.ui" line="2707"/>
-        <location filename="../widgets/mainwindow.ui" line="5217"/>
+        <location filename="../widgets/mainwindow.ui" line="5263"/>
         <source>JT65</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3297,260 +3301,260 @@ Double-click to reset to the standard 73 message</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3224"/>
-        <location filename="../widgets/mainwindow.ui" line="4778"/>
+        <location filename="../widgets/mainwindow.ui" line="4817"/>
         <source>File</source>
         <translation>Файл</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3246"/>
-        <location filename="../widgets/mainwindow.ui" line="4799"/>
+        <location filename="../widgets/mainwindow.ui" line="4839"/>
         <source>View</source>
         <translation>Вигляд</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3261"/>
-        <location filename="../widgets/mainwindow.ui" line="4823"/>
+        <location filename="../widgets/mainwindow.ui" line="4864"/>
         <source>Decode</source>
         <translation>Декодування</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3276"/>
-        <location filename="../widgets/mainwindow.ui" line="4912"/>
+        <location filename="../widgets/mainwindow.ui" line="4953"/>
         <source>Save</source>
         <translation>Зберегти</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3289"/>
-        <location filename="../widgets/mainwindow.ui" line="4925"/>
+        <location filename="../widgets/mainwindow.ui" line="4966"/>
         <source>Help</source>
         <translation>Довідка</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3312"/>
-        <location filename="../widgets/mainwindow.ui" line="4945"/>
+        <location filename="../widgets/mainwindow.ui" line="4986"/>
         <source>Mode</source>
         <translation>Режим</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3333"/>
-        <location filename="../widgets/mainwindow.ui" line="4967"/>
+        <location filename="../widgets/mainwindow.ui" line="5008"/>
         <source>Configurations</source>
         <translation>Конфігурації</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3338"/>
-        <location filename="../widgets/mainwindow.ui" line="4972"/>
+        <location filename="../widgets/mainwindow.ui" line="5013"/>
         <source>Tools</source>
         <translation>Інструменти</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3361"/>
-        <location filename="../widgets/mainwindow.ui" line="4997"/>
+        <location filename="../widgets/mainwindow.ui" line="5038"/>
         <source>Exit</source>
         <translation>Вихід</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3369"/>
-        <location filename="../widgets/mainwindow.ui" line="5005"/>
+        <location filename="../widgets/mainwindow.ui" line="5046"/>
         <source>About WSJT-X</source>
         <translation>Про WSJT-X</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3377"/>
-        <location filename="../widgets/mainwindow.ui" line="5049"/>
+        <location filename="../widgets/mainwindow.ui" line="5090"/>
         <source>Waterfall</source>
         <translation>Водоспад</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3382"/>
-        <location filename="../widgets/mainwindow.ui" line="5054"/>
+        <location filename="../widgets/mainwindow.ui" line="5095"/>
         <source>Open</source>
         <translation>Відкрити</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3385"/>
-        <location filename="../widgets/mainwindow.ui" line="5057"/>
+        <location filename="../widgets/mainwindow.ui" line="5098"/>
         <source>Ctrl+O</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3390"/>
-        <location filename="../widgets/mainwindow.ui" line="5062"/>
+        <location filename="../widgets/mainwindow.ui" line="5103"/>
         <source>Open next in directory</source>
         <translation>Відкрити наступний у каталозі</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3395"/>
-        <location filename="../widgets/mainwindow.ui" line="5067"/>
+        <location filename="../widgets/mainwindow.ui" line="5108"/>
         <source>Decode remaining files in directory</source>
         <translation>Декодувати решту файлів у каталозі</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3398"/>
-        <location filename="../widgets/mainwindow.ui" line="5070"/>
+        <location filename="../widgets/mainwindow.ui" line="5111"/>
         <source>Shift+F6</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3403"/>
-        <location filename="../widgets/mainwindow.ui" line="5075"/>
+        <location filename="../widgets/mainwindow.ui" line="5116"/>
         <source>Delete all *.wav &amp;&amp; *.c2 files in SaveDir</source>
         <translation>Видалити всі файли *.wav і *.c2 з каталогу збереження</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3425"/>
-        <location filename="../widgets/mainwindow.ui" line="5097"/>
+        <location filename="../widgets/mainwindow.ui" line="5138"/>
         <source>None</source>
         <translation>Немає</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3433"/>
-        <location filename="../widgets/mainwindow.ui" line="5105"/>
+        <location filename="../widgets/mainwindow.ui" line="5146"/>
         <source>Save all</source>
         <translation>Зберегти все</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3438"/>
-        <location filename="../widgets/mainwindow.ui" line="5110"/>
+        <location filename="../widgets/mainwindow.ui" line="5151"/>
         <source>Online User Guide</source>
         <translation>Посібник в інтернеті</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3443"/>
-        <location filename="../widgets/mainwindow.ui" line="5115"/>
+        <location filename="../widgets/mainwindow.ui" line="5156"/>
         <source>Keyboard shortcuts</source>
         <translation>Клавіатурні скорочення</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3448"/>
-        <location filename="../widgets/mainwindow.ui" line="5120"/>
+        <location filename="../widgets/mainwindow.ui" line="5161"/>
         <source>Special mouse commands</source>
         <translation>Особливі дії мишею</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3459"/>
-        <location filename="../widgets/mainwindow.ui" line="5166"/>
+        <location filename="../widgets/mainwindow.ui" line="5207"/>
         <source>JT9</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3470"/>
-        <location filename="../widgets/mainwindow.ui" line="5177"/>
+        <location filename="../widgets/mainwindow.ui" line="5218"/>
         <source>Save decoded</source>
         <translation>Зберегти декодовані</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3481"/>
-        <location filename="../widgets/mainwindow.ui" line="5032"/>
-        <location filename="../widgets/mainwindow.ui" line="5188"/>
+        <location filename="../widgets/mainwindow.ui" line="5073"/>
+        <location filename="../widgets/mainwindow.ui" line="5229"/>
         <source>Normal</source>
         <translation>Звичайний</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3492"/>
-        <location filename="../widgets/mainwindow.ui" line="5199"/>
+        <location filename="../widgets/mainwindow.ui" line="5240"/>
         <source>Deep</source>
         <translation>Глибокий</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3497"/>
-        <location filename="../widgets/mainwindow.ui" line="5204"/>
+        <location filename="../widgets/mainwindow.ui" line="5245"/>
         <source>Erase ALL.TXT</source>
         <translation>Очистити ALL.TXT</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3502"/>
-        <location filename="../widgets/mainwindow.ui" line="5209"/>
+        <location filename="../widgets/mainwindow.ui" line="5250"/>
         <source>Erase wsjtx_log.adi</source>
         <translation>Очистити wsjtx_log.adi</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3518"/>
-        <location filename="../widgets/mainwindow.ui" line="5225"/>
+        <location filename="../widgets/mainwindow.ui" line="5271"/>
         <source>Astronomical data</source>
         <translation>Астрономічні дані</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3523"/>
-        <location filename="../widgets/mainwindow.ui" line="5230"/>
+        <location filename="../widgets/mainwindow.ui" line="5276"/>
         <source>List of Type 1 prefixes and suffixes</source>
         <translation>Перелік префіксів і суфіксів 1-го типу</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3528"/>
-        <location filename="../widgets/mainwindow.ui" line="5235"/>
+        <location filename="../widgets/mainwindow.ui" line="5281"/>
         <source>Settings...</source>
         <translation>Налаштування...</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3536"/>
-        <location filename="../widgets/mainwindow.ui" line="5240"/>
+        <location filename="../widgets/mainwindow.ui" line="5286"/>
         <source>Local User Guide</source>
-        <translation>Посібник на цьому комп'ютері</translation>
+        <translation>Посібник на цьому комп&apos;ютері</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3541"/>
-        <location filename="../widgets/mainwindow.ui" line="5245"/>
+        <location filename="../widgets/mainwindow.ui" line="5291"/>
         <source>Open log directory</source>
         <translation>Відкрити каталог журналу</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3549"/>
-        <location filename="../widgets/mainwindow.ui" line="5253"/>
+        <location filename="../widgets/mainwindow.ui" line="5299"/>
         <source>JT4</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3554"/>
-        <location filename="../widgets/mainwindow.ui" line="5258"/>
+        <location filename="../widgets/mainwindow.ui" line="5304"/>
         <source>Message averaging</source>
         <translation>Усереднення повідомлень</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3557"/>
-        <location filename="../widgets/mainwindow.ui" line="5261"/>
+        <location filename="../widgets/mainwindow.ui" line="5307"/>
         <source>F7</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3565"/>
-        <location filename="../widgets/mainwindow.ui" line="5269"/>
+        <location filename="../widgets/mainwindow.ui" line="5315"/>
         <source>Enable averaging</source>
         <translation>Увімкнути усереднення</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3573"/>
-        <location filename="../widgets/mainwindow.ui" line="5277"/>
+        <location filename="../widgets/mainwindow.ui" line="5323"/>
         <source>Enable deep search</source>
         <translation>Увімкнути глибокий пошук</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3581"/>
-        <location filename="../widgets/mainwindow.ui" line="5285"/>
+        <location filename="../widgets/mainwindow.ui" line="5331"/>
         <source>WSPR</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3586"/>
-        <location filename="../widgets/mainwindow.ui" line="5290"/>
+        <location filename="../widgets/mainwindow.ui" line="5336"/>
         <source>Echo Graph</source>
         <translation>Графік відлуння</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3589"/>
-        <location filename="../widgets/mainwindow.ui" line="5293"/>
+        <location filename="../widgets/mainwindow.ui" line="5339"/>
         <source>F8</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3597"/>
-        <location filename="../widgets/mainwindow.ui" line="5301"/>
+        <location filename="../widgets/mainwindow.ui" line="5347"/>
         <source>Echo</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3600"/>
-        <location filename="../widgets/mainwindow.ui" line="5304"/>
+        <location filename="../widgets/mainwindow.ui" line="5350"/>
         <source>EME Echo mode</source>
         <translation>Режим відлуння EME</translation>
     </message>
@@ -3561,31 +3565,31 @@ Double-click to reset to the standard 73 message</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3613"/>
-        <location filename="../widgets/mainwindow.ui" line="5309"/>
+        <location filename="../widgets/mainwindow.ui" line="5355"/>
         <source>Fast Graph</source>
         <translation>Швидкий графік</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3616"/>
-        <location filename="../widgets/mainwindow.ui" line="5312"/>
+        <location filename="../widgets/mainwindow.ui" line="5358"/>
         <source>F9</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3621"/>
-        <location filename="../widgets/mainwindow.ui" line="5317"/>
+        <location filename="../widgets/mainwindow.ui" line="5363"/>
         <source>&amp;Download Samples ...</source>
         <translation>&amp;Завантажити зразки ...</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3624"/>
-        <location filename="../widgets/mainwindow.ui" line="5320"/>
+        <location filename="../widgets/mainwindow.ui" line="5366"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Download sample audio files demonstrating the various modes.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Завантажити зразки звукових файлів для різних режимів.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3632"/>
-        <location filename="../widgets/mainwindow.ui" line="5328"/>
+        <location filename="../widgets/mainwindow.ui" line="5374"/>
         <source>MSK144</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3596,145 +3600,145 @@ Double-click to reset to the standard 73 message</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3645"/>
-        <location filename="../widgets/mainwindow.ui" line="5333"/>
+        <location filename="../widgets/mainwindow.ui" line="5379"/>
         <source>Release Notes</source>
         <translation>Примітки до випуску</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3653"/>
-        <location filename="../widgets/mainwindow.ui" line="5341"/>
+        <location filename="../widgets/mainwindow.ui" line="5387"/>
         <source>Enable AP for DX Call</source>
         <translation>Увімкнути апріорне декодування для позивного DX</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3661"/>
-        <location filename="../widgets/mainwindow.ui" line="5349"/>
+        <location filename="../widgets/mainwindow.ui" line="5395"/>
         <source>FreqCal</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3666"/>
-        <location filename="../widgets/mainwindow.ui" line="5354"/>
+        <location filename="../widgets/mainwindow.ui" line="5400"/>
         <source>Measure reference spectrum</source>
         <translation>Виміряти опорний спектр</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3671"/>
-        <location filename="../widgets/mainwindow.ui" line="5359"/>
+        <location filename="../widgets/mainwindow.ui" line="5405"/>
         <source>Measure phase response</source>
         <translation>Виміряти фазову характеристику</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3676"/>
-        <location filename="../widgets/mainwindow.ui" line="5364"/>
+        <location filename="../widgets/mainwindow.ui" line="5410"/>
         <source>Erase reference spectrum</source>
         <translation>Стерти опорний спектр</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3684"/>
-        <location filename="../widgets/mainwindow.ui" line="5372"/>
+        <location filename="../widgets/mainwindow.ui" line="5418"/>
         <source>Execute frequency calibration cycle</source>
         <translation>Виконати цикл калібрування частоти</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3689"/>
-        <location filename="../widgets/mainwindow.ui" line="5377"/>
+        <location filename="../widgets/mainwindow.ui" line="5423"/>
         <source>Equalization tools ...</source>
         <translation>Засоби вирівнювання ...</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3708"/>
         <location filename="../widgets/mainwindow-orig.ui" line="3716"/>
-        <location filename="../widgets/mainwindow.ui" line="5396"/>
-        <location filename="../widgets/mainwindow.ui" line="5404"/>
+        <location filename="../widgets/mainwindow.ui" line="5442"/>
+        <location filename="../widgets/mainwindow.ui" line="5450"/>
         <source>Enable AP</source>
         <translation>Апріорне декодування</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3721"/>
-        <location filename="../widgets/mainwindow.ui" line="5409"/>
+        <location filename="../widgets/mainwindow.ui" line="5455"/>
         <source>Solve for calibration parameters</source>
         <translation>Обчислити параметри калібрування</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3726"/>
-        <location filename="../widgets/mainwindow.ui" line="5414"/>
+        <location filename="../widgets/mainwindow.ui" line="5460"/>
         <source>Copyright notice</source>
         <translation>Відомості про авторські права</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3729"/>
-        <location filename="../widgets/mainwindow.ui" line="5417"/>
+        <location filename="../widgets/mainwindow.ui" line="5463"/>
         <source>Shift+F1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3737"/>
-        <location filename="../widgets/mainwindow.ui" line="5425"/>
+        <location filename="../widgets/mainwindow.ui" line="5471"/>
         <source>Fox log</source>
         <translation>Журнал експедиції</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3742"/>
-        <location filename="../widgets/mainwindow.ui" line="5430"/>
+        <location filename="../widgets/mainwindow.ui" line="5476"/>
         <source>FT8 DXpedition Mode User Guide</source>
         <translation>Посібник із режиму експедиції FT8</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3747"/>
-        <location filename="../widgets/mainwindow.ui" line="5435"/>
+        <location filename="../widgets/mainwindow.ui" line="5481"/>
         <source>Reset Cabrillo log ...</source>
         <translation>Скинути журнал Cabrillo ...</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3752"/>
-        <location filename="../widgets/mainwindow.ui" line="5440"/>
+        <location filename="../widgets/mainwindow.ui" line="5486"/>
         <source>Color highlighting scheme</source>
         <translation>Схема кольорового виділення</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3757"/>
-        <location filename="../widgets/mainwindow.ui" line="5445"/>
+        <location filename="../widgets/mainwindow.ui" line="5491"/>
         <source>Export Cabrillo log ...</source>
         <translation>Експортувати журнал Cabrillo ...</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3762"/>
-        <location filename="../widgets/mainwindow.ui" line="5450"/>
-        <location filename="../widgets/mainwindow.ui" line="5453"/>
+        <location filename="../widgets/mainwindow.ui" line="5496"/>
+        <location filename="../widgets/mainwindow.ui" line="5499"/>
         <source>Quick-Start Guide to FST4 and FST4W</source>
         <translation>Короткий вступ до FST4 і FST4W</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3767"/>
-        <location filename="../widgets/mainwindow.ui" line="5458"/>
+        <location filename="../widgets/mainwindow.ui" line="5504"/>
         <source>Contest log</source>
         <translation>Журнал змагань</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3772"/>
-        <location filename="../widgets/mainwindow.ui" line="5481"/>
+        <location filename="../widgets/mainwindow.ui" line="5527"/>
         <source>Erase WSPR hashtable</source>
         <translation>Очистити хеш-таблицю WSPR</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3788"/>
-        <location filename="../widgets/mainwindow.ui" line="5571"/>
-        <location filename="../widgets/mainwindow.ui" line="5574"/>
+        <location filename="../widgets/mainwindow.ui" line="5617"/>
+        <location filename="../widgets/mainwindow.ui" line="5620"/>
         <source>FST4</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3796"/>
-        <location filename="../widgets/mainwindow.ui" line="5582"/>
-        <location filename="../widgets/mainwindow.ui" line="5585"/>
+        <location filename="../widgets/mainwindow.ui" line="5628"/>
+        <location filename="../widgets/mainwindow.ui" line="5631"/>
         <source>FST4W</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3812"/>
-        <location filename="../widgets/mainwindow.ui" line="5593"/>
-        <location filename="../widgets/mainwindow.ui" line="5596"/>
+        <location filename="../widgets/mainwindow.ui" line="5639"/>
+        <location filename="../widgets/mainwindow.ui" line="5642"/>
         <source>SWL Mode</source>
         <translation>Режим SWL</translation>
     </message>
@@ -3750,7 +3754,7 @@ Double-click to reset to the standard 73 message</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3828"/>
-        <location filename="../widgets/mainwindow.ui" line="5625"/>
+        <location filename="../widgets/mainwindow.ui" line="5671"/>
         <source>Auto Clear Avg after decode</source>
         <translation>Автоматично очищати усереднення після декодування</translation>
     </message>
@@ -3761,25 +3765,25 @@ Double-click to reset to the standard 73 message</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3844"/>
-        <location filename="../widgets/mainwindow.ui" line="5131"/>
+        <location filename="../widgets/mainwindow.ui" line="5172"/>
         <source>Don&apos;t split ALL.TXT</source>
         <translation>Не розділяти ALL.TXT</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3852"/>
-        <location filename="../widgets/mainwindow.ui" line="5139"/>
+        <location filename="../widgets/mainwindow.ui" line="5180"/>
         <source>Split ALL.TXT yearly</source>
         <translation>Розділяти ALL.TXT щороку</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3860"/>
-        <location filename="../widgets/mainwindow.ui" line="5147"/>
+        <location filename="../widgets/mainwindow.ui" line="5188"/>
         <source>Split ALL.TXT monthly</source>
         <translation>Розділяти ALL.TXT щомісяця</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow-orig.ui" line="3868"/>
-        <location filename="../widgets/mainwindow.ui" line="5155"/>
+        <location filename="../widgets/mainwindow.ui" line="5196"/>
         <source>Disable writing of ALL.TXT</source>
         <translation>Не вести ALL.TXT</translation>
     </message>
@@ -3825,7 +3829,7 @@ Double-click to reset to the standard 73 message</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow.ui" line="257"/>
-        <location filename="../widgets/mainwindow.ui" line="5507"/>
+        <location filename="../widgets/mainwindow.ui" line="5553"/>
         <source>Pounce</source>
         <translation>Полювання</translation>
     </message>
@@ -3857,7 +3861,7 @@ Double-click to reset to the standard 73 message</source>
     <message>
         <location filename="../widgets/mainwindow.ui" line="526"/>
         <source>Name</source>
-        <translation>Ім'я</translation>
+        <translation>Ім&apos;я</translation>
     </message>
     <message>
         <location filename="../widgets/mainwindow.ui" line="549"/>
@@ -3890,8 +3894,8 @@ Double-click to reset to the standard 73 message</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow.ui" line="660"/>
-        <location filename="../widgets/mainwindow.cpp" line="15216"/>
-        <location filename="../widgets/mainwindow.cpp" line="15305"/>
+        <location filename="../widgets/mainwindow.cpp" line="15524"/>
+        <location filename="../widgets/mainwindow.cpp" line="15613"/>
         <source>Email</source>
         <translation>Пошта</translation>
     </message>
@@ -3917,7 +3921,7 @@ Double-click to reset to the standard 73 message</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow.ui" line="819"/>
-        <location filename="../widgets/mainwindow.ui" line="4439"/>
+        <location filename="../widgets/mainwindow.ui" line="4478"/>
         <source>&gt;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3978,8 +3982,8 @@ Double-click to reset to the standard 73 message</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow.ui" line="2094"/>
-        <location filename="../widgets/mainwindow.ui" line="5016"/>
-        <location filename="../widgets/mainwindow.ui" line="5039"/>
+        <location filename="../widgets/mainwindow.ui" line="5057"/>
+        <location filename="../widgets/mainwindow.ui" line="5080"/>
         <source>3</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4040,7 +4044,7 @@ Double-click to reset to the standard 73 message</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow.ui" line="2718"/>
-        <location filename="../widgets/mainwindow.ui" line="4524"/>
+        <location filename="../widgets/mainwindow.ui" line="4563"/>
         <source>Filtering</source>
         <translation>Фільтрування</translation>
     </message>
@@ -4146,7 +4150,7 @@ Double-click to reset to the standard 73 message</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow.ui" line="2990"/>
-        <location filename="../widgets/mainwindow.cpp" line="11308"/>
+        <location filename="../widgets/mainwindow.cpp" line="11560"/>
         <source>Prefixes</source>
         <translation>Префікси</translation>
     </message>
@@ -4275,7 +4279,7 @@ Double-click to reset to the standard 73 message</source>
     </message>
     <message>
         <location filename="../widgets/mainwindow.ui" line="3344"/>
-        <location filename="../widgets/mainwindow.ui" line="5515"/>
+        <location filename="../widgets/mainwindow.ui" line="5561"/>
         <source>Clear</source>
         <translation>Очистити</translation>
     </message>
@@ -4336,638 +4340,657 @@ Double-click to reset to the standard 73 message</source>
         <translation>Авто-CQ №</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="3710"/>
+        <location filename="../widgets/mainwindow.ui" line="3708"/>
+        <source>AutoRx #</source>
+        <translation>Автоприйом №</translation>
+    </message>
+    <message>
+        <location filename="../widgets/mainwindow.ui" line="3749"/>
         <source>Min Signal</source>
         <translation>Найменший сигнал</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="3720"/>
+        <location filename="../widgets/mainwindow.ui" line="3759"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Show only stations with signal stronger than...&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="3740"/>
+        <location filename="../widgets/mainwindow.ui" line="3779"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When &amp;quot;CQ Only&amp;quot; selected, include stations calling 73/RR73.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="3743"/>
+        <location filename="../widgets/mainwindow.ui" line="3782"/>
         <source>Treat 73&apos;s as CQ</source>
         <translation>Вважати 73 за CQ</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="3750"/>
+        <location filename="../widgets/mainwindow.ui" line="3789"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When Mode Switching is enabled, alternate TX even/odd at the start of each AutoCQ cycle.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="3753"/>
-        <source>AutoCQ alternate even/odd</source>
-        <translation>Авто-CQ чергувати парні/непарні</translation>
+        <location filename="../widgets/mainwindow.ui" line="3792"/>
+        <source>AutoCQ even/odd</source>
+        <translation>Авто-CQ парні/непарні</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="3776"/>
+        <location filename="../widgets/mainwindow.ui" line="5689"/>
+        <source>DX Station Map</source>
+        <translation>Карта DX-станцій</translation>
+    </message>
+    <message>
+        <source>AutoCQ alternate even/odd</source>
+        <translation type="vanished">Авто-CQ чергувати парні/непарні</translation>
+    </message>
+    <message>
+        <location filename="../widgets/mainwindow.ui" line="3815"/>
         <source>Priority:</source>
         <translation>Пріоритет:</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="3792"/>
+        <location filename="../widgets/mainwindow.ui" line="3831"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Priority of automatic station selection:&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;- Last decoded: &lt;/span&gt;call last decoded station&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;- Distance: &lt;/span&gt;call the station with the longest distance&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;- Signal strength: &lt;/span&gt;call the station with the strongest signal&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="3796"/>
+        <location filename="../widgets/mainwindow.ui" line="3835"/>
         <source>Last decoded</source>
         <translation>Останній декодований</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="3801"/>
+        <location filename="../widgets/mainwindow.ui" line="3840"/>
         <source>Signal strength</source>
         <translation>Сила сигналу</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="3816"/>
+        <location filename="../widgets/mainwindow.ui" line="3855"/>
         <source>Band hopping</source>
         <translation>Перехід діапазонами</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="3846"/>
+        <location filename="../widgets/mainwindow.ui" line="3885"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;This feature allows you to set up automatic band changes. Cycle duration shares, mode-switching value.&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Syntax:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&amp;lt;hour zulu (UTC)&amp;gt;:&amp;lt;band1&amp;gt;,&amp;lt;band2&amp;gt;,&amp;lt;bandX&amp;gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Example:&lt;/span&gt;&lt;/p&gt;&lt;p&gt;14:20m,40m&lt;/p&gt;&lt;p&gt;22:80m:40m&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;In the above example, Z will switch between 20m and 40m between 14 and 22, then betwee 22 and 14 it will switch between 80m and 40m.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4362"/>
+        <location filename="../widgets/mainwindow.ui" line="4401"/>
         <source>Rx </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4405"/>
+        <location filename="../widgets/mainwindow.ui" line="4444"/>
         <source>&lt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4455"/>
+        <location filename="../widgets/mainwindow.ui" line="4494"/>
         <source>Tx </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4471"/>
+        <location filename="../widgets/mainwindow.ui" line="4510"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Automatically sets TX frequency by analysing the activity on the band.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4474"/>
-        <location filename="../widgets/mainwindow.ui" line="5013"/>
+        <location filename="../widgets/mainwindow.ui" line="4513"/>
+        <location filename="../widgets/mainwindow.ui" line="5054"/>
         <source>Auto</source>
         <translation>Автоматично</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4481"/>
+        <location filename="../widgets/mainwindow.ui" line="4520"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Immediately switch from Auto CQ to AutoCall.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4484"/>
+        <location filename="../widgets/mainwindow.ui" line="4523"/>
         <source>Mode Now</source>
         <translation>Режим зараз</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4491"/>
+        <location filename="../widgets/mainwindow.ui" line="4530"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Immediately switch bands if enabled&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4494"/>
+        <location filename="../widgets/mainwindow.ui" line="4533"/>
         <source>Band Now</source>
         <translation>Діапазон зараз</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4517"/>
+        <location filename="../widgets/mainwindow.ui" line="4556"/>
         <source>Reset WD</source>
         <translation>Скинути сторожа</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4538"/>
+        <location filename="../widgets/mainwindow.ui" line="4577"/>
         <source>Call </source>
         <translation>Позивний</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4594"/>
+        <location filename="../widgets/mainwindow.ui" line="4633"/>
         <source> Grid </source>
         <translation>Локатор</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4651"/>
+        <location filename="../widgets/mainwindow.ui" line="4690"/>
         <source>F/H: None</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4656"/>
+        <location filename="../widgets/mainwindow.ui" line="4695"/>
         <source>F/H: Fox</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4661"/>
+        <location filename="../widgets/mainwindow.ui" line="4700"/>
         <source>F/H: Hound</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4827"/>
+        <location filename="../widgets/mainwindow.ui" line="4868"/>
         <source>Parameters</source>
         <translation>Параметри</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4831"/>
+        <location filename="../widgets/mainwindow.ui" line="4872"/>
         <source>Decoder sensitivity</source>
         <translation>Чутливість декодера</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4839"/>
+        <location filename="../widgets/mainwindow.ui" line="4880"/>
         <source>Decoder start</source>
         <translation>Початок декодування</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4849"/>
+        <location filename="../widgets/mainwindow.ui" line="4890"/>
         <source>Number of FT8 threads</source>
         <translation>Кількість потоків FT8</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4867"/>
+        <location filename="../widgets/mainwindow.ui" line="4908"/>
         <source>QSO RX freq sensitivity</source>
         <translation>Чутливість на частоті QSO</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="4875"/>
+        <location filename="../widgets/mainwindow.ui" line="4916"/>
         <source>Decoding cycles</source>
         <translation>Цикли декодування</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5011"/>
+        <location filename="../widgets/mainwindow.ui" line="5052"/>
         <source>Use multi-threaded FT8 decoder</source>
         <translation>Багатопотоковий декодер FT8</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5017"/>
+        <location filename="../widgets/mainwindow.ui" line="5058"/>
         <source>4</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5018"/>
+        <location filename="../widgets/mainwindow.ui" line="5059"/>
         <source>5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5019"/>
+        <location filename="../widgets/mainwindow.ui" line="5060"/>
         <source>6</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5020"/>
+        <location filename="../widgets/mainwindow.ui" line="5061"/>
         <source>7</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5021"/>
+        <location filename="../widgets/mainwindow.ui" line="5062"/>
         <source>8</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5022"/>
+        <location filename="../widgets/mainwindow.ui" line="5063"/>
         <source>9</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5023"/>
+        <location filename="../widgets/mainwindow.ui" line="5064"/>
         <source>10</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5024"/>
+        <location filename="../widgets/mainwindow.ui" line="5065"/>
         <source>11</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5025"/>
+        <location filename="../widgets/mainwindow.ui" line="5066"/>
         <source>12</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5026"/>
+        <location filename="../widgets/mainwindow.ui" line="5067"/>
         <source>Minimum</source>
         <translation>Найменший</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5027"/>
+        <location filename="../widgets/mainwindow.ui" line="5068"/>
         <source>Use low thresholds</source>
         <translation>Знижені пороги</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5028"/>
+        <location filename="../widgets/mainwindow.ui" line="5069"/>
         <source>Use subpass</source>
         <translation>Додатковий прохід декодування</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5029"/>
+        <location filename="../widgets/mainwindow.ui" line="5070"/>
         <source>2-Stage</source>
         <translation>2 етапи</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5030"/>
+        <location filename="../widgets/mainwindow.ui" line="5071"/>
         <source>3-Stage</source>
         <translation>3 етапи</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5031"/>
+        <location filename="../widgets/mainwindow.ui" line="5072"/>
         <source>Early</source>
         <translation>Рано</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5033"/>
+        <location filename="../widgets/mainwindow.ui" line="5074"/>
         <source>Late</source>
         <translation>Пізно</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5034"/>
+        <location filename="../widgets/mainwindow.ui" line="5075"/>
         <source>Low</source>
         <translation>Низький</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5035"/>
+        <location filename="../widgets/mainwindow.ui" line="5076"/>
         <source>Medium</source>
         <translation>Середній</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5036"/>
+        <location filename="../widgets/mainwindow.ui" line="5077"/>
         <source>High</source>
         <translation>Високий</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5040"/>
+        <location filename="../widgets/mainwindow.ui" line="5081"/>
         <source>Disable clicks on waterfall</source>
         <translation>Вимкнути кліки по водоспаду</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5041"/>
+        <location filename="../widgets/mainwindow.ui" line="5082"/>
         <source>Reduce false decodes</source>
         <translation>Менше хибних декодів</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5042"/>
+        <location filename="../widgets/mainwindow.ui" line="5083"/>
         <source>Hide AP information</source>
         <translation>Ховати відомості про апріорне декодування</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5043"/>
+        <location filename="../widgets/mainwindow.ui" line="5084"/>
         <source>Wideband DX Call search</source>
         <translation>Широкосмуговий пошук позивного DX</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5044"/>
+        <location filename="../widgets/mainwindow.ui" line="5085"/>
         <source>Hide FT8 dupe messages</source>
         <translation>Ховати повторні повідомлення FT8</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5045"/>
+        <location filename="../widgets/mainwindow.ui" line="5086"/>
         <source>Skip a8 decodes</source>
         <translation>Пропускати декоди a8</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5046"/>
+        <location filename="../widgets/mainwindow.ui" line="5087"/>
         <source>Full Duplex Mode</source>
         <translation>Повнодуплексний режим</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5463"/>
+        <location filename="../widgets/mainwindow.ui" line="5255"/>
+        <source>Rotate wsjtx_log.adi</source>
+        <translation>Архівувати wsjtx_log.adi</translation>
+    </message>
+    <message>
+        <location filename="../widgets/mainwindow.ui" line="5509"/>
         <source>QSY Message Creator</source>
         <translation>Створювач повідомлень QSY</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5468"/>
+        <location filename="../widgets/mainwindow.ui" line="5514"/>
         <source>QSY Monitor</source>
         <translation>Спостереження за QSY</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5476"/>
+        <location filename="../widgets/mainwindow.ui" line="5522"/>
         <source>Enable QSY Popups</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5494"/>
+        <location filename="../widgets/mainwindow.ui" line="5540"/>
         <source>FT2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5495"/>
+        <location filename="../widgets/mainwindow.ui" line="5541"/>
         <source>FT2: fast FT4 (3.75 s T/R, 2x tone spacing)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5499"/>
+        <location filename="../widgets/mainwindow.ui" line="5545"/>
         <source>Ignore station</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5502"/>
+        <location filename="../widgets/mainwindow.ui" line="5548"/>
         <source>Add station to the temporary ignore list.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5510"/>
+        <location filename="../widgets/mainwindow.ui" line="5556"/>
         <source>Call the station as soon as it becomes available.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5518"/>
+        <location filename="../widgets/mainwindow.ui" line="5564"/>
         <source>Clear this window</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5523"/>
+        <location filename="../widgets/mainwindow.ui" line="5569"/>
         <source>Set Rx Freq</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5528"/>
+        <location filename="../widgets/mainwindow.ui" line="5574"/>
         <source>QRZ Lookup</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5533"/>
+        <location filename="../widgets/mainwindow.ui" line="5579"/>
         <source>Copy</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5536"/>
+        <location filename="../widgets/mainwindow.ui" line="5582"/>
         <source>Copy selected line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5544"/>
+        <location filename="../widgets/mainwindow.ui" line="5590"/>
         <source>Dock Windows</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5552"/>
+        <location filename="../widgets/mainwindow.ui" line="5598"/>
         <source>Call info</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5563"/>
+        <location filename="../widgets/mainwindow.ui" line="5609"/>
         <source>WSJT-Z Debug </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5601"/>
+        <location filename="../widgets/mainwindow.ui" line="5647"/>
         <source>About WSJT-Z</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5609"/>
+        <location filename="../widgets/mainwindow.ui" line="5655"/>
         <source>Dark mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5633"/>
-        <location filename="../widgets/mainwindow.cpp" line="15876"/>
+        <location filename="../widgets/mainwindow.ui" line="5679"/>
+        <location filename="../widgets/mainwindow.cpp" line="16239"/>
         <source>Raw View</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.ui" line="5638"/>
+        <location filename="../widgets/mainwindow.ui" line="5684"/>
         <source>PSK Reporter</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="334"/>
+        <location filename="../widgets/mainwindow.cpp" line="335"/>
         <source>Rig Control Error</source>
         <translation>Збій керування трансивером</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="428"/>
-        <location filename="../widgets/mainwindow.cpp" line="7295"/>
-        <location filename="../widgets/mainwindow.cpp" line="11941"/>
+        <location filename="../widgets/mainwindow.cpp" line="429"/>
+        <location filename="../widgets/mainwindow.cpp" line="7370"/>
+        <location filename="../widgets/mainwindow.cpp" line="12194"/>
         <source>Receiving</source>
         <translation>Прийом</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="589"/>
+        <location filename="../widgets/mainwindow.cpp" line="601"/>
         <source>Do you want to reconfigure the radio interface?</source>
-        <translation>Бажаєте змінити налаштування з'єднання з трансивером?</translation>
+        <translation>Бажаєте змінити налаштування з&apos;єднання з трансивером?</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="657"/>
+        <location filename="../widgets/mainwindow.cpp" line="669"/>
         <source>Error Scanning ADIF Log</source>
         <translation>Помилка читання журналу ADIF</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="662"/>
+        <location filename="../widgets/mainwindow.cpp" line="674"/>
         <source>Scanned ADIF log, %1 worked-before records created. CTY: %2</source>
-        <translation>Журнал ADIF прочитано, створено записів про попередні зв'язки: %1. CTY: %2</translation>
+        <translation>Журнал ADIF прочитано, створено записів про попередні зв&apos;язки: %1. CTY: %2</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="852"/>
+        <location filename="../widgets/mainwindow.cpp" line="870"/>
         <source>Error Loading LotW Users Data</source>
         <translation>Помилка завантаження даних про користувачів LotW</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="999"/>
+        <location filename="../widgets/mainwindow.cpp" line="1023"/>
         <source>Error Writing WAV File</source>
         <translation>Помилка запису файлу WAV</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="1029"/>
+        <location filename="../widgets/mainwindow.cpp" line="1053"/>
         <source>Enumerating audio devices</source>
         <translation>Перелічування звукових пристроїв</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="1047"/>
+        <location filename="../widgets/mainwindow.cpp" line="1071"/>
         <source>Configurations...</source>
         <translation>Конфігурації...</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="1116"/>
-        <location filename="../widgets/mainwindow.cpp" line="9553"/>
-        <location filename="../widgets/mainwindow.cpp" line="9563"/>
-        <location filename="../widgets/mainwindow.cpp" line="9610"/>
-        <location filename="../widgets/mainwindow.cpp" line="9620"/>
-        <location filename="../widgets/mainwindow.cpp" line="9663"/>
-        <location filename="../widgets/mainwindow.cpp" line="9677"/>
-        <location filename="../widgets/mainwindow.cpp" line="9828"/>
-        <location filename="../widgets/mainwindow.cpp" line="9829"/>
-        <location filename="../widgets/mainwindow.cpp" line="9902"/>
-        <location filename="../widgets/mainwindow.cpp" line="9903"/>
-        <location filename="../widgets/mainwindow.cpp" line="9909"/>
-        <location filename="../widgets/mainwindow.cpp" line="9910"/>
-        <location filename="../widgets/mainwindow.cpp" line="10046"/>
-        <location filename="../widgets/mainwindow.cpp" line="10047"/>
-        <location filename="../widgets/mainwindow.cpp" line="10126"/>
-        <location filename="../widgets/mainwindow.cpp" line="10127"/>
-        <location filename="../widgets/mainwindow.cpp" line="11447"/>
-        <location filename="../widgets/mainwindow.cpp" line="11450"/>
-        <location filename="../widgets/mainwindow.cpp" line="11455"/>
-        <location filename="../widgets/mainwindow.cpp" line="11458"/>
+        <location filename="../widgets/mainwindow.cpp" line="1140"/>
+        <location filename="../widgets/mainwindow.cpp" line="9684"/>
+        <location filename="../widgets/mainwindow.cpp" line="9694"/>
+        <location filename="../widgets/mainwindow.cpp" line="9741"/>
+        <location filename="../widgets/mainwindow.cpp" line="9751"/>
+        <location filename="../widgets/mainwindow.cpp" line="9794"/>
+        <location filename="../widgets/mainwindow.cpp" line="9808"/>
+        <location filename="../widgets/mainwindow.cpp" line="9959"/>
+        <location filename="../widgets/mainwindow.cpp" line="9960"/>
+        <location filename="../widgets/mainwindow.cpp" line="10033"/>
+        <location filename="../widgets/mainwindow.cpp" line="10034"/>
+        <location filename="../widgets/mainwindow.cpp" line="10040"/>
+        <location filename="../widgets/mainwindow.cpp" line="10041"/>
+        <location filename="../widgets/mainwindow.cpp" line="10177"/>
+        <location filename="../widgets/mainwindow.cpp" line="10178"/>
+        <location filename="../widgets/mainwindow.cpp" line="10265"/>
+        <location filename="../widgets/mainwindow.cpp" line="10266"/>
+        <location filename="../widgets/mainwindow.cpp" line="11699"/>
+        <location filename="../widgets/mainwindow.cpp" line="11702"/>
+        <location filename="../widgets/mainwindow.cpp" line="11707"/>
+        <location filename="../widgets/mainwindow.cpp" line="11710"/>
         <source>Message</source>
         <translation>Повідомлення</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="1145"/>
+        <location filename="../widgets/mainwindow.cpp" line="1169"/>
         <source>Error Killing jt9.exe Process</source>
         <translation>Помилка завершення процесу jt9.exe</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="1146"/>
+        <location filename="../widgets/mainwindow.cpp" line="1170"/>
         <source>KillByName return code: %1</source>
         <translation>Код повернення KillByName: %1</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="1161"/>
+        <location filename="../widgets/mainwindow.cpp" line="1185"/>
         <source>Error removing &quot;%1&quot;</source>
         <translation>Помилка видалення «%1»</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="1162"/>
+        <location filename="../widgets/mainwindow.cpp" line="1186"/>
         <source>Click OK to retry</source>
         <translation>Натисніть «Гаразд», щоб повторити</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="1366"/>
+        <location filename="../widgets/mainwindow.cpp" line="1390"/>
         <source>&lt;a href=&quot;qrz-lookup&quot;&gt;DX Call&lt;/a&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="1428"/>
+        <location filename="../widgets/mainwindow.cpp" line="1452"/>
         <source>UaHam</source>
         <translation>UaHam</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="2136"/>
-        <location filename="../widgets/mainwindow.cpp" line="10092"/>
+        <location filename="../widgets/mainwindow.cpp" line="2164"/>
+        <location filename="../widgets/mainwindow.cpp" line="10223"/>
         <source>Improper mode</source>
         <translation>Невідповідний режим</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="2333"/>
-        <location filename="../widgets/mainwindow.cpp" line="13637"/>
+        <location filename="../widgets/mainwindow.cpp" line="2367"/>
+        <location filename="../widgets/mainwindow.cpp" line="13890"/>
         <source>File Open Error</source>
         <translation>Помилка відкриття файлу</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="2334"/>
-        <location filename="../widgets/mainwindow.cpp" line="12069"/>
-        <location filename="../widgets/mainwindow.cpp" line="12678"/>
-        <location filename="../widgets/mainwindow.cpp" line="13638"/>
-        <location filename="../widgets/mainwindow.cpp" line="13824"/>
+        <location filename="../widgets/mainwindow.cpp" line="2368"/>
+        <location filename="../widgets/mainwindow.cpp" line="12322"/>
+        <location filename="../widgets/mainwindow.cpp" line="12931"/>
+        <location filename="../widgets/mainwindow.cpp" line="13891"/>
+        <location filename="../widgets/mainwindow.cpp" line="14077"/>
         <source>Cannot open &quot;%1&quot; for append: %2</source>
         <translation>Не вдалося відкрити «%1» для дозапису: %2</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="2488"/>
+        <location filename="../widgets/mainwindow.cpp" line="2522"/>
         <source>Error saving c2 file</source>
         <translation>Помилка збереження файлу c2</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="2693"/>
+        <location filename="../widgets/mainwindow.cpp" line="2744"/>
         <source>Error in Sound Input</source>
         <translation>Помилка звукового входу</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="2699"/>
+        <location filename="../widgets/mainwindow.cpp" line="2750"/>
         <source>Error in Sound Output</source>
         <translation>Помилка звукового виходу</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="2801"/>
-        <location filename="../widgets/mainwindow.cpp" line="3401"/>
+        <location filename="../widgets/mainwindow.cpp" line="2852"/>
+        <location filename="../widgets/mainwindow.cpp" line="3452"/>
         <source>Single-Period Decodes</source>
         <translation>Декоди за один період</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="2802"/>
-        <location filename="../widgets/mainwindow.cpp" line="3402"/>
+        <location filename="../widgets/mainwindow.cpp" line="2853"/>
+        <location filename="../widgets/mainwindow.cpp" line="3453"/>
         <source>Average Decodes</source>
         <translation>Усереднені декоди</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3207"/>
+        <location filename="../widgets/mainwindow.cpp" line="3258"/>
         <source>Change Operator</source>
         <translation>Змінити оператора</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3207"/>
+        <location filename="../widgets/mainwindow.cpp" line="3258"/>
         <source>New operator:</source>
         <translation>Новий оператор:</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3376"/>
+        <location filename="../widgets/mainwindow.cpp" line="3427"/>
         <source>Status File Error</source>
         <translation>Помилка файлу стану</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3377"/>
-        <location filename="../widgets/mainwindow.cpp" line="8842"/>
+        <location filename="../widgets/mainwindow.cpp" line="3428"/>
+        <location filename="../widgets/mainwindow.cpp" line="8956"/>
         <source>Cannot open &quot;%1&quot; for writing: %2</source>
         <translation>Не вдалося відкрити «%1» для запису: %2</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3406"/>
+        <location filename="../widgets/mainwindow.cpp" line="3457"/>
         <source>Decodes containing My Call</source>
         <translation>Декоди з моїм позивним</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3776"/>
+        <location filename="../widgets/mainwindow.cpp" line="3834"/>
         <source>ON</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3776"/>
+        <location filename="../widgets/mainwindow.cpp" line="3834"/>
         <source>OFF</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3778"/>
+        <location filename="../widgets/mainwindow.cpp" line="3836"/>
         <source>Auto Call mode, Similarly to Auto CQ, but the earth doesn&apos;t implode. Gluten free. Right-click to toggle pileup mode (directed-call responses only): %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3816"/>
-        <location filename="../widgets/mainwindow.cpp" line="3857"/>
+        <location filename="../widgets/mainwindow.cpp" line="3874"/>
+        <location filename="../widgets/mainwindow.cpp" line="3915"/>
         <source>No stderr output captured.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3820"/>
+        <location filename="../widgets/mainwindow.cpp" line="3878"/>
         <source>Subprocess Error</source>
         <translation>Помилка підпроцесу</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3821"/>
+        <location filename="../widgets/mainwindow.cpp" line="3879"/>
         <source>Subprocess failed with exit code %1 (%2)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3823"/>
+        <location filename="../widgets/mainwindow.cpp" line="3881"/>
         <source>crashed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3823"/>
+        <location filename="../widgets/mainwindow.cpp" line="3881"/>
         <source>normal exit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3824"/>
+        <location filename="../widgets/mainwindow.cpp" line="3882"/>
         <source>Running: %1
 %2</source>
         <translation>Виконується: %1
 %2</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3861"/>
+        <location filename="../widgets/mainwindow.cpp" line="3919"/>
         <source>Subprocess error</source>
         <translation>Помилка підпроцесу</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3862"/>
+        <location filename="../widgets/mainwindow.cpp" line="3920"/>
         <source>Running: %1
 %2
 
@@ -4976,22 +4999,22 @@ Stderr tail:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3900"/>
+        <location filename="../widgets/mainwindow.cpp" line="3958"/>
         <source>Reference spectrum saved</source>
         <translation>Опорний спектр збережено</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3985"/>
+        <location filename="../widgets/mainwindow.cpp" line="4043"/>
         <source>Invalid data in fmt.all at line %1</source>
         <translation>Хибні дані у fmt.all, рядок %1</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3991"/>
+        <location filename="../widgets/mainwindow.cpp" line="4049"/>
         <source>Good Calibration Solution</source>
         <translation>Калібрування вдале</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="3992"/>
+        <location filename="../widgets/mainwindow.cpp" line="4050"/>
         <source>&lt;pre&gt;%1%L2 ±%L3 ppm
 %4%L5 ±%L6 Hz
 
@@ -5000,44 +5023,44 @@ Stderr tail:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="4006"/>
+        <location filename="../widgets/mainwindow.cpp" line="4064"/>
         <source>Delete Calibration Measurements</source>
         <translation>Видалити виміри калібрування</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="4007"/>
+        <location filename="../widgets/mainwindow.cpp" line="4065"/>
         <source>The &quot;fmt.all&quot; file will be renamed as &quot;fmt.bak&quot;</source>
         <translation>Файл «fmt.all» буде перейменовано на «fmt.bak»</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="4019"/>
+        <location filename="../widgets/mainwindow.cpp" line="4077"/>
         <source>If you make fair use of any part of WSJT-X under terms of the GNU General Public License, you must display the following copyright notice prominently in your derivative work:
 
 &quot;The algorithms, source code, look-and-feel of WSJT-X and related programs, and protocol specifications for the modes FSK441, FST4, FT8, JT4, JT6M, JT9, JT65, JTMS, QRA64, Q65, MSK144 are Copyright (C) 2001-2024 by one or more of the following authors: Joseph Taylor, K1JT; Bill Somerville, G4WJS; Steven Franke, K9AN; Nico Palermo, IV3NWV; Greg Beam, KI7MT; Michael Black, W9MDB; Edson Pereira, PY2SDR; Philip Karn, KA9Q; Uwe Risse, DG2YCB; Brian Moran, N9ADG; and other members of the WSJT Development Group.&quot;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="4467"/>
+        <location filename="../widgets/mainwindow.cpp" line="4525"/>
         <source>No data read from disk. Wrong file format?</source>
         <translation>З диска нічого не прочитано. Хибний формат файлу?</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="4474"/>
+        <location filename="../widgets/mainwindow.cpp" line="4532"/>
         <source>Confirm Delete</source>
         <translation>Підтвердіть видалення</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="4475"/>
+        <location filename="../widgets/mainwindow.cpp" line="4533"/>
         <source>Are you sure you want to delete all *.wav and *.c2 files in &quot;%1&quot;?</source>
         <translation>Ви впевнені, що хочете видалити всі файли *.wav і *.c2 з «%1»?</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="4512"/>
+        <location filename="../widgets/mainwindow.cpp" line="4570"/>
         <source>Keyboard Shortcuts</source>
         <translation>Клавіатурні скорочення</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="4514"/>
+        <location filename="../widgets/mainwindow.cpp" line="4572"/>
         <source>&lt;table cellspacing=1&gt;
   &lt;tr&gt;&lt;td&gt;&lt;b&gt;Esc      &lt;/b&gt;&lt;/td&gt;&lt;td&gt;Stop Tx, abort QSO, clear next-call queue&lt;/td&gt;&lt;/tr&gt;
   &lt;tr&gt;&lt;td&gt;&lt;b&gt;F1       &lt;/b&gt;&lt;/td&gt;&lt;td&gt;Online User&apos;s Guide (Alt: transmit Tx6)&lt;/td&gt;&lt;/tr&gt;
@@ -5089,12 +5112,12 @@ Stderr tail:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="4572"/>
+        <location filename="../widgets/mainwindow.cpp" line="4630"/>
         <source>Special Mouse Commands</source>
         <translation>Особливі дії мишею</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="4574"/>
+        <location filename="../widgets/mainwindow.cpp" line="4632"/>
         <source>&lt;table cellpadding=5&gt;
   &lt;tr&gt;
     &lt;th align=&quot;right&quot;&gt;Click on&lt;/th&gt;
@@ -5148,28 +5171,28 @@ Stderr tail:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="5026"/>
+        <location filename="../widgets/mainwindow.cpp" line="5084"/>
         <source>No more files to open.</source>
         <translation>Більше файлів для відкриття немає.</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="6450"/>
-        <location filename="../widgets/mainwindow.cpp" line="12725"/>
+        <location filename="../widgets/mainwindow.cpp" line="6531"/>
+        <location filename="../widgets/mainwindow.cpp" line="12978"/>
         <source>Spotting to PSK Reporter unavailable</source>
         <translation>Надсилання спотів на PSK Reporter недоступне</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="6633"/>
+        <location filename="../widgets/mainwindow.cpp" line="6708"/>
         <source>Please choose another Tx frequency. WSJT-X will not knowingly transmit another mode in the WSPR sub-band on 30m.</source>
         <translation>Оберіть іншу частоту передачі. WSJT-X свідомо не передаватиме в піддіапазоні WSPR іншим режимом.</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="6637"/>
+        <location filename="../widgets/mainwindow.cpp" line="6712"/>
         <source>WSPR Guard Band</source>
         <translation>Захисна смуга WSPR</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="6657"/>
+        <location filename="../widgets/mainwindow.cpp" line="6732"/>
         <source>Please choose another dial frequency.
 Must be 3Khz away from %1.
 WSJT-X will not operate in Fox mode
@@ -5180,17 +5203,17 @@ WSJT-X не працюватиме в режимі експедиції
 з перекриттям піддіапазонів WSPR.</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="6662"/>
+        <location filename="../widgets/mainwindow.cpp" line="6737"/>
         <source>Fox Mode warning</source>
         <translation>Попередження про режим експедиції</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="7419"/>
+        <location filename="../widgets/mainwindow.cpp" line="7499"/>
         <source>Last Tx: %1</source>
         <translation>Остання передача: %1</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="7915"/>
+        <location filename="../widgets/mainwindow.cpp" line="8013"/>
         <source>Should you switch to EU VHF Contest mode?
 
 To do so, check &apos;Special operating activity&apos; and
@@ -5200,338 +5223,390 @@ To do so, check &apos;Special operating activity&apos; and
 Для цього позначте «Особлива активність» і оберіть відповідний варіант.</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="7940"/>
+        <location filename="../widgets/mainwindow.cpp" line="8038"/>
         <source>Should you switch to ARRL Field Day mode?</source>
         <translation>Перемкнутися в режим ARRL Field Day?</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="7945"/>
+        <location filename="../widgets/mainwindow.cpp" line="8043"/>
         <source>Should you switch to RTTY contest mode?</source>
         <translation>Перемкнутися в режим змагань RTTY?</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="8804"/>
-        <location filename="../widgets/mainwindow.cpp" line="8823"/>
-        <location filename="../widgets/mainwindow.cpp" line="8841"/>
-        <location filename="../widgets/mainwindow.cpp" line="8868"/>
+        <location filename="../widgets/mainwindow.cpp" line="8918"/>
+        <location filename="../widgets/mainwindow.cpp" line="8937"/>
+        <location filename="../widgets/mainwindow.cpp" line="8955"/>
+        <location filename="../widgets/mainwindow.cpp" line="8982"/>
         <source>Add to CALL3.TXT</source>
         <translation>Додати до CALL3.TXT</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="8805"/>
+        <location filename="../widgets/mainwindow.cpp" line="8919"/>
         <source>Please enter a valid grid locator</source>
         <translation>Введіть дійсний локатор</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="8824"/>
+        <location filename="../widgets/mainwindow.cpp" line="8938"/>
         <source>Cannot open &quot;%1&quot; for read/write: %2</source>
         <translation>Не вдалося відкрити «%1» для читання та запису: %2</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="8866"/>
+        <location filename="../widgets/mainwindow.cpp" line="8980"/>
         <source>%1
 is already in CALL3.TXT, do you wish to replace it?</source>
         <translation>%1
 вже є в CALL3.TXT; замінити?</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="9155"/>
+        <location filename="../widgets/mainwindow.cpp" line="9269"/>
         <source>Warning:  DX Call field is empty.</source>
         <translation>Увага: поле позивного DX порожнє.</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="9250"/>
+        <location filename="../widgets/mainwindow.cpp" line="9364"/>
         <source>Log file error</source>
         <translation>Помилка файлу журналу</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="9251"/>
+        <location filename="../widgets/mainwindow.cpp" line="9365"/>
         <source>Cannot open &quot;%1&quot;</source>
         <translation>Не вдалося відкрити «%1»</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="9276"/>
+        <location filename="../widgets/mainwindow.cpp" line="9407"/>
         <source>Error sending log to N1MM</source>
         <translation>Помилка надсилання журналу в N1MM</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="9277"/>
+        <location filename="../widgets/mainwindow.cpp" line="9408"/>
         <source>Write returned &quot;%1&quot;</source>
         <translation>Запис повернув «%1»</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="9673"/>
+        <location filename="../widgets/mainwindow.cpp" line="9804"/>
         <source>Stations calling DXpedition %1</source>
         <translation>Станції, що викликають експедицію %1</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="9706"/>
+        <location filename="../widgets/mainwindow.cpp" line="9837"/>
         <source>Show Already Worked</source>
         <translation>Показувати вже опрацьованих</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="9708"/>
+        <location filename="../widgets/mainwindow.cpp" line="9839"/>
         <source>Super Fox</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="9726"/>
+        <location filename="../widgets/mainwindow.cpp" line="9857"/>
         <source>Super Hound</source>
         <translation>Супермисливець</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="9737"/>
+        <location filename="../widgets/mainwindow.cpp" line="9868"/>
         <source>Hound</source>
         <translation>Мисливець</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="10136"/>
+        <location filename="../widgets/mainwindow.cpp" line="10275"/>
         <source>Tx Messages</source>
         <translation>Повідомлення на передачу</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="10486"/>
-        <location filename="../widgets/mainwindow.cpp" line="10497"/>
-        <location filename="../widgets/mainwindow.cpp" line="10537"/>
-        <location filename="../widgets/mainwindow.cpp" line="10547"/>
+        <location filename="../widgets/mainwindow.cpp" line="10625"/>
+        <location filename="../widgets/mainwindow.cpp" line="10636"/>
+        <location filename="../widgets/mainwindow.cpp" line="10676"/>
+        <location filename="../widgets/mainwindow.cpp" line="10787"/>
         <source>Confirm Erase</source>
         <translation>Підтвердіть очищення</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="10487"/>
+        <location filename="../widgets/mainwindow.cpp" line="10626"/>
         <source>Are you sure you want to erase file ALL.TXT?</source>
         <translation>Ви впевнені, що хочете очистити файл ALL.TXT?</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="10498"/>
+        <location filename="../widgets/mainwindow.cpp" line="10637"/>
         <source>Are you sure you want to erase the list of Q65 callers?</source>
         <translation>Ви впевнені, що хочете очистити перелік станцій, які викликали в Q65?</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="10508"/>
-        <location filename="../widgets/mainwindow.cpp" line="12853"/>
+        <location filename="../widgets/mainwindow.cpp" line="10647"/>
+        <location filename="../widgets/mainwindow.cpp" line="13106"/>
         <source>Confirm Reset</source>
         <translation>Підтвердіть скидання</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="10509"/>
+        <location filename="../widgets/mainwindow.cpp" line="10648"/>
         <source>Are you sure you want to erase your contest log?</source>
         <translation>Ви впевнені, що хочете очистити журнал змагань?</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="10510"/>
+        <location filename="../widgets/mainwindow.cpp" line="10649"/>
         <source>Doing this will remove all QSO records for the current contest. They will be kept in the ADIF log file but will not be available for export in your Cabrillo log.</source>
         <translation>Це прибере всі записи QSO поточних змагань. Вони лишаться у файлі журналу ADIF, але зникнуть із журналу змагань.</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="10530"/>
+        <location filename="../widgets/mainwindow.cpp" line="10669"/>
         <source>Cabrillo Log saved</source>
         <translation>Журнал Cabrillo збережено</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="10538"/>
+        <location filename="../widgets/mainwindow.cpp" line="10677"/>
         <source>Are you sure you want to erase file wsjtx_log.adi?</source>
         <translation>Ви впевнені, що хочете очистити файл wsjtx_log.adi?</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="10548"/>
+        <location filename="../widgets/mainwindow.cpp" line="10688"/>
+        <source>Confirm Rotate</source>
+        <translation>Підтвердіть архівування</translation>
+    </message>
+    <message>
+        <location filename="../widgets/mainwindow.cpp" line="10689"/>
+        <source>Rotate the current wsjtx_log.adi file to a timestamped backup and start a new log?</source>
+        <translation>Перенести поточний wsjtx_log.adi в архівну копію з датою й часом у назві та почати новий журнал?</translation>
+    </message>
+    <message>
+        <location filename="../widgets/mainwindow.cpp" line="10703"/>
+        <source>Rotate: Rate limited, ignoring rotation request within 5 seconds</source>
+        <translation>Архівування: запит проігноровано, від попереднього минуло менше 5 секунд</translation>
+    </message>
+    <message>
+        <location filename="../widgets/mainwindow.cpp" line="10716"/>
+        <location filename="../widgets/mainwindow.cpp" line="10740"/>
+        <location filename="../widgets/mainwindow.cpp" line="10754"/>
+        <source>Rotate ADIF Log</source>
+        <translation>Архівувати журнал ADIF</translation>
+    </message>
+    <message>
+        <location filename="../widgets/mainwindow.cpp" line="10716"/>
+        <source>No wsjtx_log.adi file exists to rotate.</source>
+        <translation>Файлу wsjtx_log.adi для архівування немає.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/mainwindow.cpp" line="10720"/>
+        <source>Rotate: No wsjtx_log.adi file exists to rotate.</source>
+        <translation>Архівування: файлу wsjtx_log.adi немає.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/mainwindow.cpp" line="10740"/>
+        <source>Failed to rotate the current ADIF log file.</source>
+        <translation>Не вдалося заархівувати поточний файл журналу ADIF.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/mainwindow.cpp" line="10744"/>
+        <source>Rotate: Failed to rotate the current ADIF log file.</source>
+        <translation>Архівування: не вдалося заархівувати поточний файл журналу ADIF.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/mainwindow.cpp" line="10754"/>
+        <source>Failed to create a new ADIF log file.</source>
+        <translation>Не вдалося створити новий файл журналу ADIF.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/mainwindow.cpp" line="10758"/>
+        <source>Rotate: Failed to create a new ADIF log file.</source>
+        <translation>Архівування: не вдалося створити новий файл журналу ADIF.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/mainwindow.cpp" line="10788"/>
         <source>Are you sure you want to erase the WSPR hashtable?</source>
         <translation>Ви впевнені, що хочете очистити хеш-таблицю WSPR?</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="10869"/>
+        <location filename="../widgets/mainwindow.cpp" line="11121"/>
         <source>Please confirm setting RxFreq to %1 Hz.
 SuperFox should be at 750 Hz.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="11283"/>
+        <location filename="../widgets/mainwindow.cpp" line="11535"/>
         <source>Tune digital gain </source>
         <translation>Цифрове підсилення при налаштуванні тоном</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="11285"/>
+        <location filename="../widgets/mainwindow.cpp" line="11537"/>
         <source>Transmit digital gain </source>
         <translation>Цифрове підсилення при передачі</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="11777"/>
+        <location filename="../widgets/mainwindow.cpp" line="12030"/>
         <source>Could not listen on port %1: %2</source>
         <translation>Не вдалося зайняти порт %1: %2</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="11798"/>
+        <location filename="../widgets/mainwindow.cpp" line="12051"/>
         <source>blocking</source>
         <translation>блокування</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="11799"/>
+        <location filename="../widgets/mainwindow.cpp" line="12052"/>
         <source>showing only</source>
         <translation>лише обрані</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="11800"/>
-        <location filename="../widgets/mainwindow.cpp" line="11812"/>
+        <location filename="../widgets/mainwindow.cpp" line="12053"/>
+        <location filename="../widgets/mainwindow.cpp" line="12065"/>
         <source>off</source>
         <translation>вимкнено</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="11804"/>
+        <location filename="../widgets/mainwindow.cpp" line="12057"/>
         <source>Filter: %1 %2 (%3 hidden)</source>
         <translation>Фільтр: %1 %2 (приховано %3)</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="11822"/>
+        <location filename="../widgets/mainwindow.cpp" line="12075"/>
         <source>connected on port %1</source>
         <translation>підключено на порту %1</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="11823"/>
+        <location filename="../widgets/mainwindow.cpp" line="12076"/>
         <source>waiting for a browser on port %1</source>
         <translation>очікує на браузер на порту %1</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="11825"/>
+        <location filename="../widgets/mainwindow.cpp" line="12078"/>
         <source>UaHam: connected, %1 sent</source>
         <translation>UaHam: підключено, надіслано %1</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="11826"/>
+        <location filename="../widgets/mainwindow.cpp" line="12079"/>
         <source>UaHam: waiting on %1</source>
         <translation>UaHam: очікує на порту %1</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="11908"/>
+        <location filename="../widgets/mainwindow.cpp" line="12161"/>
         <source>Network Error</source>
         <translation>Помилка мережі</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="11909"/>
+        <location filename="../widgets/mainwindow.cpp" line="12162"/>
         <source>Error: %1
 UDP server %2:%3</source>
         <translation>Помилка: %1
 Сервер UDP %2:%3</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="12068"/>
+        <location filename="../widgets/mainwindow.cpp" line="12321"/>
         <source>File Error</source>
         <translation>Помилка файлу</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="12354"/>
+        <location filename="../widgets/mainwindow.cpp" line="12607"/>
         <source>Phase Training Disabled</source>
         <translation>Навчання фази вимкнено</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="12357"/>
+        <location filename="../widgets/mainwindow.cpp" line="12610"/>
         <source>Phase Training Enabled</source>
         <translation>Навчання фази ввімкнено</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="12532"/>
+        <location filename="../widgets/mainwindow.cpp" line="12785"/>
         <source>Runaway Tx watchdog</source>
         <translation> Сторож передачі спрацював</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="12588"/>
+        <location filename="../widgets/mainwindow.cpp" line="12841"/>
         <source>WD:%1s</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="12596"/>
+        <location filename="../widgets/mainwindow.cpp" line="12849"/>
         <source>WD:%1m</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="12600"/>
+        <location filename="../widgets/mainwindow.cpp" line="12853"/>
         <source>WD:%1m%2s</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="12681"/>
-        <location filename="../widgets/mainwindow.cpp" line="13827"/>
+        <location filename="../widgets/mainwindow.cpp" line="12934"/>
+        <location filename="../widgets/mainwindow.cpp" line="14080"/>
         <source>Log File Error</source>
         <translation>Помилка файлу журналу</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="12854"/>
+        <location filename="../widgets/mainwindow.cpp" line="13107"/>
         <source>Are you sure you want to clear the QSO queues?</source>
         <translation>Ви впевнені, що хочете очистити черги QSO?</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="12864"/>
-        <location filename="../widgets/mainwindow.cpp" line="12867"/>
+        <location filename="../widgets/mainwindow.cpp" line="13117"/>
+        <location filename="../widgets/mainwindow.cpp" line="13120"/>
         <source>Free Text Message</source>
         <translation>Повідомлення довільним текстом</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="12865"/>
-        <location filename="../widgets/mainwindow.cpp" line="12868"/>
+        <location filename="../widgets/mainwindow.cpp" line="13118"/>
+        <location filename="../widgets/mainwindow.cpp" line="13121"/>
         <source>Message:</source>
         <translation>Повідомлення:</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="12894"/>
+        <location filename="../widgets/mainwindow.cpp" line="13147"/>
         <source>TOTP: No seed entered in fox configuration to generate verification code.</source>
         <translation>TOTP: у налаштуваннях експедиції не введено ключ для створення коду перевірки.</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="14099"/>
+        <location filename="../widgets/mainwindow.cpp" line="14352"/>
         <source>TOTP SF: seed not long enough.</source>
         <translation>TOTP SF: ключ закороткий.</translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="14186"/>
+        <location filename="../widgets/mainwindow.cpp" line="14441"/>
         <source>Added current ignore list to permanent ignore list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="15008"/>
+        <location filename="../widgets/mainwindow.cpp" line="15316"/>
         <source>Band Activity view: Raw</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="15009"/>
+        <location filename="../widgets/mainwindow.cpp" line="15317"/>
         <source>Band Activity view: Filtered</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="15144"/>
+        <location filename="../widgets/mainwindow.cpp" line="15452"/>
         <source>QRZ Login Failed: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="15214"/>
+        <location filename="../widgets/mainwindow.cpp" line="15522"/>
         <source>&lt;a href=&quot;mailto:%1&quot;&gt;Email&lt;/a&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="15246"/>
+        <location filename="../widgets/mainwindow.cpp" line="15554"/>
         <source>QRZ session expired, reconnecting...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="15250"/>
+        <location filename="../widgets/mainwindow.cpp" line="15558"/>
         <source>QRZ Lookup Failed: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="15455"/>
+        <location filename="../widgets/mainwindow.cpp" line="15767"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Left-click toggles mode switching.&lt;/p&gt;&lt;p&gt;Right-click enables Smart Mode Switching.&lt;/p&gt;&lt;p&gt;Smart mode disables Hold Tx Freq during the Auto Call cycle and runs Auto Slot Finder before the first Auto CQ.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="15463"/>
+        <location filename="../widgets/mainwindow.cpp" line="15775"/>
         <source>Smart Mode Switching</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="15463"/>
+        <location filename="../widgets/mainwindow.cpp" line="15775"/>
         <source>Mode Switching</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/mainwindow.cpp" line="15878"/>
+        <location filename="../widgets/mainwindow.cpp" line="16241"/>
         <source>&lt;a href=&quot;toggle_ba_view&quot; style=&quot;text-decoration:none; color:inherit;&quot;&gt;%1&lt;/a&gt;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5575,42 +5650,42 @@ UDP server %2:%3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../widgets/pskreporterwidget.ui" line="30"/>
+        <location filename="../widgets/pskreporterwidget.ui" line="45"/>
         <source>Time</source>
         <translation>Час</translation>
     </message>
     <message>
-        <location filename="../widgets/pskreporterwidget.ui" line="35"/>
+        <location filename="../widgets/pskreporterwidget.ui" line="50"/>
         <source>Call</source>
         <translation>Позивний</translation>
     </message>
     <message>
-        <location filename="../widgets/pskreporterwidget.ui" line="40"/>
+        <location filename="../widgets/pskreporterwidget.ui" line="55"/>
         <source>Rpt</source>
         <translation>Рапорт</translation>
     </message>
     <message>
-        <location filename="../widgets/pskreporterwidget.ui" line="48"/>
+        <location filename="../widgets/pskreporterwidget.ui" line="63"/>
         <source>Country</source>
         <translation>Країна</translation>
     </message>
     <message>
-        <location filename="../widgets/pskreporterwidget.ui" line="53"/>
+        <location filename="../widgets/pskreporterwidget.ui" line="68"/>
         <source>Freq</source>
         <translation>Частота</translation>
     </message>
     <message>
-        <location filename="../widgets/pskreporterwidget.ui" line="58"/>
+        <location filename="../widgets/pskreporterwidget.ui" line="73"/>
         <source>Mode</source>
         <translation>Режим</translation>
     </message>
     <message>
-        <location filename="../widgets/pskreporterwidget.ui" line="63"/>
+        <location filename="../widgets/pskreporterwidget.ui" line="78"/>
         <source>Loc</source>
         <translation>Локатор</translation>
     </message>
     <message>
-        <location filename="../widgets/pskreporterwidget.ui" line="71"/>
+        <location filename="../widgets/pskreporterwidget.ui" line="86"/>
         <source>Frequency</source>
         <translation>Частота</translation>
     </message>
@@ -6011,7 +6086,7 @@ Message</source>
     <message>
         <location filename="../widgets/QSYMessageCreator.ui" line="2100"/>
         <source>Please check your PC Clock</source>
-        <translation>Перевірте годинник на комп'ютері</translation>
+        <translation>Перевірте годинник на комп&apos;ютері</translation>
     </message>
     <message>
         <location filename="../widgets/QSYMessageCreator.ui" line="2107"/>
@@ -6044,7 +6119,7 @@ Message</source>
     <message>
         <location filename="../widgets/qsymonitor.ui" line="60"/>
         <source>Clear</source>
-        <translation type="unfinished"></translation>
+        <translation>Очистити</translation>
     </message>
     <message>
         <location filename="../widgets/qsymonitor.cpp" line="23"/>
@@ -6145,7 +6220,7 @@ A hidden station is hidden from Band Activity, from Rx Frequency and from Active
 ALL.TXT keeps every decode, and other programs reading WSJT-X over UDP still see them all.
 In &quot;show only&quot; mode a decode whose country cannot be established — free text, an unresolved &lt;...&gt; callsign — is hidden as well.</source>
         <translation>Вирішує за країною DXCC, а не за збігом тексту, хто потрапляє у вікна декодування.
-Прихована станція не з'являється ні в активності діапазону, ні у вікні частоти прийому, ні в переліку активних станцій, і автопослідовність не відповість їй навіть на прямий виклик.
+Прихована станція не з&apos;являється ні в активності діапазону, ні у вікні частоти прийому, ні в переліку активних станцій, і автопослідовність не відповість їй навіть на прямий виклик.
 ALL.TXT зберігає всі декоди, і програми, що читають WSJT-X по UDP, теж бачать усе.
 У режимі «лише обрані» декод, країну якого визначити не вдалося — довільний текст, нерозгаданий позивний &lt;...&gt; — теж приховується.</translation>
     </message>
@@ -6167,7 +6242,11 @@ ALL.TXT зберігає всі декоди, і програми, що чита
     <message numerus="yes">
         <location filename="../UaHam/SettingsTabs.cpp" line="176"/>
         <source>%n country(s) ticked. The filter is off, so nothing is hidden.</source>
-        <translation><numerusform>Позначено країн: %n. Фільтр вимкнено, тож нічого не приховано.</numerusform><numerusform>Позначено країн: %n. Фільтр вимкнено, тож нічого не приховано.</numerusform><numerusform>Позначено країн: %n. Фільтр вимкнено, тож нічого не приховано.</numerusform></translation>
+        <translation>
+            <numerusform>Позначено країн: %n. Фільтр вимкнено, тож нічого не приховано.</numerusform>
+            <numerusform>Позначено країн: %n. Фільтр вимкнено, тож нічого не приховано.</numerusform>
+            <numerusform>Позначено країн: %n. Фільтр вимкнено, тож нічого не приховано.</numerusform>
+        </translation>
     </message>
     <message>
         <location filename="../UaHam/SettingsTabs.cpp" line="183"/>
@@ -6177,12 +6256,20 @@ ALL.TXT зберігає всі декоди, і програми, що чита
     <message numerus="yes">
         <location filename="../UaHam/SettingsTabs.cpp" line="188"/>
         <source>Hiding %n country(s).</source>
-        <translation><numerusform>Приховано країн: %n.</numerusform><numerusform>Приховано країн: %n.</numerusform><numerusform>Приховано країн: %n.</numerusform></translation>
+        <translation>
+            <numerusform>Приховано країн: %n.</numerusform>
+            <numerusform>Приховано країн: %n.</numerusform>
+            <numerusform>Приховано країн: %n.</numerusform>
+        </translation>
     </message>
     <message numerus="yes">
         <location filename="../UaHam/SettingsTabs.cpp" line="189"/>
         <source>Showing %n country(s) and nothing else.</source>
-        <translation><numerusform>Показано лише країн: %n.</numerusform><numerusform>Показано лише країн: %n.</numerusform><numerusform>Показано лише країн: %n.</numerusform></translation>
+        <translation>
+            <numerusform>Показано лише країн: %n.</numerusform>
+            <numerusform>Показано лише країн: %n.</numerusform>
+            <numerusform>Показано лише країн: %n.</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -6218,9 +6305,9 @@ Anything not yet translated stays in English, and technical terms — mode names
         <source>Lets the award pages on uahamaward.com receive a contact the moment it is logged, whether you logged it yourself or auto-sequencing did.
 This replaces the separate bridge program: there is nothing else to download, and nothing else to keep up to date.
 With no log page open in a browser nothing is sent, and logging works exactly as it always does — the connection is a copy for somebody watching, never a step in logging a contact.</source>
-        <translation>Дає сторінкам нагород на uahamaward.com отримувати зв'язок тієї ж миті, коли його записано — байдуже, записали ви його самі чи це зробила автопослідовність.
+        <translation>Дає сторінкам нагород на uahamaward.com отримувати зв&apos;язок тієї ж миті, коли його записано — байдуже, записали ви його самі чи це зробила автопослідовність.
 Це замінює окрему програму-місток: більше нема чого завантажувати й нема чого оновлювати.
-Якщо жодну сторінку журналу не відкрито в браузері, нічого не надсилається, і запис зв'язку працює точно так, як завжди — з'єднання це копія для того, хто дивиться, а не крок у записі зв'язку.</translation>
+Якщо жодну сторінку журналу не відкрито в браузері, нічого не надсилається, і запис зв&apos;язку працює точно так, як завжди — з&apos;єднання це копія для того, хто дивиться, а не крок у записі зв&apos;язку.</translation>
     </message>
     <message>
         <location filename="../UaHam/SettingsTabs.cpp" line="215"/>
@@ -6264,7 +6351,11 @@ With no log page open in a browser nothing is sent, and logging works exactly as
     <message numerus="yes">
         <location filename="../UaHam/StatusWidget.cpp" line="49"/>
         <source>%1 — %n country(s)</source>
-        <translation><numerusform>%1 — країн: %n</numerusform><numerusform>%1 — країн: %n</numerusform><numerusform>%1 — країн: %n</numerusform></translation>
+        <translation>
+            <numerusform>%1 — країн: %n</numerusform>
+            <numerusform>%1 — країн: %n</numerusform>
+            <numerusform>%1 — країн: %n</numerusform>
+        </translation>
     </message>
 </context>
 <context>
@@ -6390,7 +6481,7 @@ With no log page open in a browser nothing is sent, and logging works exactly as
     <message>
         <location filename="../widgets/widegraph.ui" line="317"/>
         <source>Number of FFTs averaged (controls waterfall scrolling rate)</source>
-        <translation>Скільки перетворень Фур'є усереднюється (задає швидкість прокрутки водоспаду)</translation>
+        <translation>Скільки перетворень Фур&apos;є усереднюється (задає швидкість прокрутки водоспаду)</translation>
     </message>
     <message>
         <location filename="../widgets/widegraph.ui" line="320"/>
@@ -6692,12 +6783,12 @@ With no log page open in a browser nothing is sent, and logging works exactly as
     <message>
         <location filename="../Configuration.ui" line="292"/>
         <source>Show if decoded stations are new DXCC entities or worked before.</source>
-        <translation>Показувати, чи є декодована станція новою країною DXCC, чи зв'язок з нею вже був.</translation>
+        <translation>Показувати, чи є декодована станція новою країною DXCC, чи зв&apos;язок з нею вже був.</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="295"/>
         <source>Show &amp;DXCC, grid, and worked-before status</source>
-        <translation>Показувати &amp;країну, локатор і чи був зв'язок раніше</translation>
+        <translation>Показувати &amp;країну, локатор і чи був зв&apos;язок раніше</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="315"/>
@@ -6835,7 +6926,7 @@ quiet period when decoding is done.</source>
     <message>
         <location filename="../Configuration.ui" line="529"/>
         <source>Radio interface configuration settings.</source>
-        <translation>Налаштування з'єднання з трансивером.</translation>
+        <translation>Налаштування з&apos;єднання з трансивером.</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="535"/>
@@ -7075,7 +7166,7 @@ other hardware interface for PTT.</source>
     <message>
         <location filename="../Configuration.ui" line="951"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Number of data bits used to communicate with your radio&apos;s CAT interface (usually eight).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Кількість бітів даних для зв'язку з інтерфейсом CAT трансивера (зазвичай вісім).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Кількість бітів даних для зв&apos;язку з інтерфейсом CAT трансивера (зазвичай вісім).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="954"/>
@@ -7105,7 +7196,7 @@ other hardware interface for PTT.</source>
     <message>
         <location filename="../Configuration.ui" line="1005"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Number of stop bits used when communicating with your radio&apos;s CAT interface&lt;/p&gt;&lt;p&gt;(consult you radio&apos;s manual for details).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Кількість стопових бітів для зв'язку з інтерфейсом CAT трансивера&lt;/p&gt;&lt;p&gt;(подробиці шукайте в посібнику до трансивера).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Кількість стопових бітів для зв&apos;язку з інтерфейсом CAT трансивера&lt;/p&gt;&lt;p&gt;(подробиці шукайте в посібнику до трансивера).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="1008"/>
@@ -7136,7 +7227,7 @@ other hardware interface for PTT.</source>
     <message>
         <location filename="../Configuration.ui" line="1056"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Flow control protocol used between this computer and your radio&apos;s CAT interface (usually &amp;quot;None&amp;quot; but some require &amp;quot;Hardware&amp;quot;).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Протокол керування потоком між комп'ютером і інтерфейсом CAT трансивера (зазвичай «None», але деяким потрібен «Hardware»).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Протокол керування потоком між комп&apos;ютером і інтерфейсом CAT трансивера (зазвичай «None», але деяким потрібен «Hardware»).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="1059"/>
@@ -7209,7 +7300,7 @@ a few, particularly some Kenwood rigs, require it).</source>
     <message>
         <location filename="../Configuration.ui" line="1258"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Attempt to connect to the radio with these settings.&lt;/p&gt;&lt;p&gt;The button will turn green if the connection is successful or red if there is a problem.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Спробувати з'єднатися з трансивером із цими налаштуваннями.&lt;/p&gt;&lt;p&gt;Кнопка позеленіє в разі успіху або почервоніє, якщо є проблема.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Спробувати з&apos;єднатися з трансивером із цими налаштуваннями.&lt;/p&gt;&lt;p&gt;Кнопка позеленіє в разі успіху або почервоніє, якщо є проблема.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="1261"/>
@@ -7374,7 +7465,7 @@ Unless you have multiple radios connected on different
 channels; then you will usually want to select mono or
 both here.</source>
         <translation>Оберіть звуковий канал для передачі.
-Якщо у вас не під'єднано кілька трансиверів на різних
+Якщо у вас не під&apos;єднано кілька трансиверів на різних
 каналах, тут зазвичай варто обрати моно або обидва.</translation>
     </message>
     <message>
@@ -7459,17 +7550,17 @@ both here.</source>
     <message>
         <location filename="../Configuration.ui" line="1734"/>
         <source>Power Memory By Band</source>
-        <translation>Пам'ять потужності за діапазонами</translation>
+        <translation>Пам&apos;ять потужності за діапазонами</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="1737"/>
         <source>Remember power settings by band</source>
-        <translation>Запам'ятовувати потужність для кожного діапазону</translation>
+        <translation>Запам&apos;ятовувати потужність для кожного діапазону</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="1743"/>
         <source>Enable power memory during transmit</source>
-        <translation>Пам'ять потужності під час передачі</translation>
+        <translation>Пам&apos;ять потужності під час передачі</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="1746"/>
@@ -7479,7 +7570,7 @@ both here.</source>
     <message>
         <location filename="../Configuration.ui" line="1753"/>
         <source>Enable power memory during tuning</source>
-        <translation>Пам'ять потужності під час налаштування тоном</translation>
+        <translation>Пам&apos;ять потужності під час налаштування тоном</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="1756"/>
@@ -7566,7 +7657,7 @@ comments field.</source>
         <source>Check this option to force the clearing of the DX Call
 and DX Grid fields when a 73 or free text message is sent.</source>
         <translation>Позначте, щоб примусово очищати поля позивного й локатора DX,
-коли надіслано 73 або записано зв'язок.</translation>
+коли надіслано 73 або записано зв&apos;язок.</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="1927"/>
@@ -7591,7 +7682,7 @@ and DX Grid fields when a 73 or free text message is sent.</source>
     <message>
         <location filename="../Configuration.ui" line="1951"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Check to have QSOs logged automatically, when complete.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Позначте, щоб зв'язки записувалися автоматично після завершення.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Позначте, щоб зв&apos;язки записувалися автоматично після завершення.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="1954"/>
@@ -7616,22 +7707,22 @@ and DX Grid fields when a 73 or free text message is sent.</source>
     <message>
         <location filename="../Configuration.ui" line="1987"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Check this option if a reliable connection is needed&lt;/p&gt;&lt;p&gt;Most users do not need this, the default uses UDP which is more efficient. Only check this if you have evidence that UDP traffic from you to PSK Reporter is being lost.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Позначте, якщо потрібне надійне з'єднання.&lt;/p&gt;&lt;p&gt;Більшості це не потрібно: типово використовується UDP, і він ефективніший. Вмикайте лише тоді, коли маєте підстави вважати, що ваші споти не доходять.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Позначте, якщо потрібне надійне з&apos;єднання.&lt;/p&gt;&lt;p&gt;Більшості це не потрібно: типово використовується UDP, і він ефективніший. Вмикайте лише тоді, коли маєте підстави вважати, що ваші споти не доходять.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="1990"/>
         <source>Use TCP/IP connection</source>
-        <translation>З'єднання через TCP/IP</translation>
+        <translation>З&apos;єднання через TCP/IP</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="1997"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Enable PSK Reporter band activity feedback so data is passed automatically without opening the PSK Reporter window.&lt;/p&gt;&lt;p&gt;A restart is required after enabling this setting.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Увімкнути зворотний зв'язок PSK Reporter про активність на діапазоні (потрібен перезапуск).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Увімкнути зворотний зв&apos;язок PSK Reporter про активність на діапазоні (потрібен перезапуск).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="2000"/>
         <source>Enable PSK Reporter band activity feedback (restart required)</source>
-        <translation>Зворотний зв'язок PSK Reporter про активність на діапазоні (потрібен перезапуск)</translation>
+        <translation>Зворотний зв&apos;язок PSK Reporter про активність на діапазоні (потрібен перезапуск)</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="2009"/>
@@ -7661,7 +7752,7 @@ and DX Grid fields when a 73 or free text message is sent.</source>
     <message>
         <location filename="../Configuration.ui" line="2056"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Optional hostname of network service to receive decodes.&lt;/p&gt;&lt;p&gt;Formats:&lt;/p&gt;&lt;ul style=&quot;margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;&quot;&gt;&lt;li style=&quot; margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;hostname&lt;/li&gt;&lt;li style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;IPv4 address&lt;/li&gt;&lt;li style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;IPv6 address&lt;/li&gt;&lt;li style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;IPv4 multicast group address&lt;/li&gt;&lt;li style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;IPv6 multicast group address&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Clearing this field will disable the broadcasting of UDP status updates.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Необов'язкове ім'я вузла мережевої служби, яка прийматиме декоди.&lt;/p&gt;&lt;p&gt;Формати:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Необов&apos;язкове ім&apos;я вузла мережевої служби, яка прийматиме декоди.&lt;/p&gt;&lt;p&gt;Формати:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="2066"/>
@@ -7731,22 +7822,22 @@ and DX Grid fields when a 73 or free text message is sent.</source>
     <message>
         <location filename="../Configuration.ui" line="2171"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;When checked, WSJT-X will broadcast a logged contact in ADIF format to the configured hostname and port. &lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Якщо позначено, WSJT-X розсилатиме записаний зв'язок у форматі ADIF на вказані вузол і порт.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Якщо позначено, WSJT-X розсилатиме записаний зв&apos;язок у форматі ADIF на вказані вузол і порт.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="2174"/>
         <source>Enable logged contact ADIF broadcast</source>
-        <translation>Розсилати ADIF записаних зв'язків</translation>
+        <translation>Розсилати ADIF записаних зв&apos;язків</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="2181"/>
         <source>Server name or IP address:</source>
-        <translation>Ім'я або IP-адреса сервера:</translation>
+        <translation>Ім&apos;я або IP-адреса сервера:</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="2191"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Optional host name of N1MM Logger+ program to receive ADIF UDP broadcasts. This is usually &apos;localhost&apos; or ip address 127.0.0.1&lt;/p&gt;&lt;p&gt;Formats:&lt;/p&gt;&lt;ul style=&quot;margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;&quot;&gt;&lt;li style=&quot; margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;hostname&lt;/li&gt;&lt;li style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;IPv4 address&lt;/li&gt;&lt;li style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;IPv6 address&lt;/li&gt;&lt;li style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;IPv4 multicast group address&lt;/li&gt;&lt;li style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;IPv6 multicast group address&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Clearing this field will disable broadcasting of ADIF information via UDP.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Необов'язкове ім'я вузла програми N1MM Logger+, яка прийматиме розсилку ADIF по UDP. Зазвичай це «localhost» або адреса 127.0.0.1.&lt;/p&gt;&lt;p&gt;Формати:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Необов&apos;язкове ім&apos;я вузла програми N1MM Logger+, яка прийматиме розсилку ADIF по UDP. Зазвичай це «localhost» або адреса 127.0.0.1.&lt;/p&gt;&lt;p&gt;Формати:&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="2198"/>
@@ -7833,7 +7924,7 @@ Right click for insert and delete options.</source>
     <message>
         <location filename="../Configuration.ui" line="2474"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Click to scan the wsjtx_log.adi ADIF file again for worked before information&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Натисніть, щоб ще раз переглянути файл wsjtx_log.adi і оновити відомості про попередні зв'язки.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Натисніть, щоб ще раз переглянути файл wsjtx_log.adi і оновити відомості про попередні зв&apos;язки.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="2477"/>
@@ -7853,7 +7944,7 @@ Right click for insert and delete options.</source>
     <message>
         <location filename="../Configuration.ui" line="2496"/>
         <source>Include extra WAE entities</source>
-        <translation>Враховувати додаткові суб'єкти WAE</translation>
+        <translation>Враховувати додаткові суб&apos;єкти WAE</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="2503"/>
@@ -8066,7 +8157,7 @@ Right click for insert and delete options.</source>
     <message>
         <location filename="../Configuration.ui" line="2940"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Maximum number of erasure patterns for stochastic soft-decision Reed Solomon decoder is 10^(n/2).&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Найбільша кількість шаблонів стирання для стохастичного декодування Ріда — Соломона з м'якими рішеннями.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Найбільша кількість шаблонів стирання для стохастичного декодування Ріда — Соломона з м&apos;якими рішеннями.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="2956"/>
@@ -8535,7 +8626,7 @@ Right click for insert and delete options.</source>
     <message>
         <location filename="../Configuration.ui" line="3836"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Resets the RX frequency at the end of each QSO.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Прирівнювати частоту прийому до частоти передачі наприкінці кожного зв'язку.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Прирівнювати частоту прийому до частоти передачі наприкінці кожного зв&apos;язку.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="3839"/>
@@ -8580,7 +8671,7 @@ Right click for insert and delete options.</source>
     <message>
         <location filename="../Configuration.ui" line="3902"/>
         <source>Username</source>
-        <translation>Ім'я користувача</translation>
+        <translation>Ім&apos;я користувача</translation>
     </message>
     <message>
         <location filename="../Configuration.ui" line="3912"/>
@@ -8679,7 +8770,7 @@ Right click for insert and delete options.</source>
     <message>
         <location filename="../main.cpp" line="430"/>
         <source>Unable to create shared memory segment</source>
-        <translation>Не вдалося створити сегмент спільної пам'яті</translation>
+        <translation>Не вдалося створити сегмент спільної пам&apos;яті</translation>
     </message>
     <message>
         <location filename="../main.cpp" line="432"/>
@@ -8699,7 +8790,7 @@ Right click for insert and delete options.</source>
     <message>
         <location filename="../main.cpp" line="439"/>
         <source>Shared memory error</source>
-        <translation>Помилка спільної пам'яті</translation>
+        <translation>Помилка спільної пам&apos;яті</translation>
     </message>
     <message>
         <location filename="../main.cpp" line="451"/>
