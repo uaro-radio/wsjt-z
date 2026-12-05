@@ -38,6 +38,14 @@ when there are none. Upstream deleted `contrib/tls`; here the files stay,
 because upstream WSJT-Z still carries them and deleting them would turn its
 next change there into a conflict. Nothing installs them any more.
 
+Checked on the lab PC before release: both builds unpacked side by side, one
+throwaway configuration (callsign set, no rig, no spotting), the PSK Reporter
+window opened from the View menu. uaham4 loaded no OpenSSL, opened no
+connection, and the window's first cell read "TLS initialization failed".
+uaham5 loaded `libssl-4-x64.dll` and `libcrypto-4-x64.dll`, held a TLS
+connection to `retrieve.pskreporter.info`, and its table came back empty and
+without an error — the station had no spots that hour.
+
 ---
 
 ## 3.0.0-2.0.21-uaham4 — 2026-12-05
